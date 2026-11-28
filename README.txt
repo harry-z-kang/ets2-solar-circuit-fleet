@@ -1,5 +1,8 @@
 SOLAR CIRCUIT — GEORGIA TECH SOLAR RACING INSPIRED FLEET
-Version 0.5.3 | Personal alumni tribute | 27 November 2026
+Version 0.5.3 | Personal alumni tribute | 28 November 2026
+
+TRUCK FLEET VISUAL REFINEMENT
+The remaining 76 paint definitions across 25 truck families have a repeatable Blender check. Main body stripes and logos are calibrated to the local meshes; painted lower accessories use navy and painted mirrors/sunshades use white. See docs/TRUCK-FLEET-VISUAL-CHECK.md. The existing FH6 Aero XL Van Leer artwork and the coach/trailer modules are preserved. Replace the truck module with the current gtsr-trucks-v0.5.3.scs.
 
 FH6 FRONT STRIPE AND LOGO IN 0.5.3
 FH6 Aero XL Van Leer gold stripe slopes down along the front panel line and continues across the nose. The enlarged 936-pixel logo and caption move down about 15 cm, retaining front-corner clearance. Original logo proportions and TK-05 / VAN LEER retained. Replace the truck module with v0.5.3; coach v0.5.3 and trailer v0.5.3 are unchanged. Five Blender views, 379 checks and 15 saved-scene checks passed. Details: docs/FH6-LARGER-LOGO.md.
@@ -55,7 +58,7 @@ credits/: logo provenance, template attribution and MIT notice for adapted PJP c
 
 Edit an SVG in Inkscape or another SVG editor at its original canvas size. Keep the team logo's proportions and the clear space around it. Arial remains live editable text; the font is not bundled. To change fleet numbers, edit the text on the appropriate vehicle SVG as well as any decal master. Editing a master decal does not automatically alter the mapped vehicle sources.
 
-The package now contains 118 texture sets, including 29 new Mercedes/DAF maps and four refreshed heavy maps. The optional source/rebuild.py utility supports conditional DLC sections and regenerates PNG/DDS files from those SVGs and writes updated .scs modules under rebuilt/mods/. It needs Python, Pillow and PyMuPDF (pip install pillow pymupdf). Run it from any folder:
+The package now contains 133 texture sets, including 29 new Mercedes/DAF maps and four refreshed heavy maps. The optional source/rebuild.py utility supports conditional DLC sections and regenerates PNG/DDS files from those SVGs and writes updated .scs modules under rebuilt/mods/. It needs Python, Pillow and PyMuPDF (pip install pillow pymupdf). Run it from any folder:
   python source/rebuild.py
 or rebuild selected vehicle textures:
   python source/rebuild.py --texture scania-s-high-roof

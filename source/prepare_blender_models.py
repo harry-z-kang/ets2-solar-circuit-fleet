@@ -17,19 +17,24 @@ def main():
     parser.add_argument('--game-dir', type=Path, default=Path('C:/Program Files (x86)/Steam/steamapps/common/Euro Truck Simulator 2'))
     parser.add_argument('--converter', type=Path, default=ROOT/'work/panel-refinement/converter_pix.exe')
     parser.add_argument('--models', type=Path, default=ROOT/'work/panel-refinement/converted')
-    parser.add_argument('--vehicle', help='One key from blender-vehicles.json; default all four.')
+    parser.add_argument('--vehicle', help='One vehicle key from the selected config; default all entries.')
+    parser.add_argument('--config',type=Path,default=ROOT/'source/blender-vehicles.json')
     args = parser.parse_args()
     args.models = args.models.resolve()
     args.models.relative_to((ROOT/'work').resolve())
-    config = json.loads((ROOT/'source/blender-vehicles.json').read_text())
+    config = json.loads(args.config.read_text())
     chosen = [config[args.vehicle]] if args.vehicle else config.values()
     models = {p['model'] for vehicle in chosen for p in vehicle['parts']} | set(WHEELS)
     models.add('vehicle/truck/volvo_fh16_2012/accessory/s_deflector/stock.pim')
     args.models.mkdir(parents=True, exist_ok=True)
     for name in sorted(models):
-        archives = ['base_share.scs', 'base_vehicle.scs', 'dlc_volvo_fh_2024.scs']
+        target = args.models/name
+        if target.exists() and target.with_suffix('.pit').exists():
+            continue
+        archives = ['base_share.scs', 'base_vehicle.scs']
         if '/truck/' in name:
-            archives += ['dlc_volvo_fh_2021.scs']
+            archives += [p.name for p in args.game_dir.glob('dlc_*.scs')
+                         if any(v in p.stem for v in ['volvo_fh','iveco_sway','man_tgx','renault_etech','daf_2021','daf_xd','daf_xf_electric'])]
         if '/sunshld/' in name:
             archives += ['dlc_volvo_tuning_pack.scs']
         if '/bus/' in name:

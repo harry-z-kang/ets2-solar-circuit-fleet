@@ -1,5 +1,6 @@
 """Small read-only importer for ConverterPIX text exports; no game data bundled."""
 from pathlib import Path
+from functools import lru_cache
 import re
 import struct
 
@@ -24,9 +25,24 @@ def named(block):
     return re.search(r'Name:\s*"([^"]+)"', block)[1]
 
 
-def locators(path):
+@lru_cache(maxsize=256)
+def locators(path, variant='default'):
+    path = Path(path)
+    text = path.read_text()
+    variants = list(sections(path.with_suffix('.pit').read_text(), 'Variant'))
+    selected = next((v for v in variants if named(v).lower() == variant.lower()), variants[0])
+    visible = {named(p) for p in sections(selected, 'Part') if re.search(r'Value:\s*\(\s*1\s*\)', p)}
+    indices = set()
+    for part in sections(text, 'Part'):
+        if named(part) in visible:
+            match = re.search(r'^[ \t]*Locators:[ \t]*([^\r\n]*)', part, re.M)
+            if match:
+                indices.update(map(int, match[1].split()))
     result = {}
-    for block in sections(Path(path).read_text(), 'Locator'):
+    for block in sections(text, 'Locator'):
+        index = int(re.search(r'\bIndex:\s*(\d+)', block)[1])
+        if index not in indices:
+            continue
         result[named(block)] = {
             key.lower(): [number(v) for v in re.search(key + r':\s*\(([^)]+)', block)[1].split()]
             for key in ['Position', 'Rotation']
@@ -44,6 +60,27 @@ def transform(point, locator, direction=False):
     return (vx+w*tx+y*tz-z*ty+offset[0], vy+w*ty+z*tx-x*tz+offset[1], vz+w*tz+x*ty-y*tx+offset[2])
 
 
+def attachment(models, config, part):
+    """Resolve a native pin, including accessories attached to other accessories."""
+    if not part.get('locator'):
+        return None
+    root = part.get('locator_root')
+    if root == 'chassis':
+        parent = next(p for p in config['parts'] if p.get('wheel_root'))
+    elif root and root.startswith('part:'):
+        parent = next(p for p in config['parts'] if p.get('locator') == root[5:])
+    else:
+        parent = next(p for p in config['parts'] if p['model'] == config['main'])
+    child = locators(Path(models)/parent['model'],parent.get('variant','default'))[part['locator']]
+    mount = attachment(models, config, parent)
+    if not mount:
+        return child
+    a,b,c,d = mount['rotation']; e,f,g,h = child['rotation']
+    return {'position': transform(child['position'], mount),
+            'rotation': (a*e-b*f-c*g-d*h, a*f+b*e+c*h-d*g,
+                         a*g-b*h+c*e+d*f, a*h+b*g-c*f+d*e)}
+
+
 def read_model(path, variant='default', look='default'):
     path = Path(path)
     text = path.read_text()
@@ -56,7 +93,7 @@ def read_model(path, variant='default', look='default'):
         for attr in sections(block, 'Attribute'):
             tag = re.search(r'Tag:\s*"([^"]+)"', attr)[1]
             values = re.search(r'Value:\s*\(([^)]+)', attr)
-            if values:
+            if values and not re.search(r'Format:\s*STRING', attr):
                 attributes[tag] = tuple(number(v) for v in values[1].split())
         textures = {}
         for tex in sections(block, 'Texture'):
@@ -73,7 +110,7 @@ def read_model(path, variant='default', look='default'):
     indices = set()
     for part in sections(text, 'Part'):
         if named(part) in visible:
-            match = re.search(r'^\s*Pieces:\s*([^\n]+)', part, re.M)
+            match = re.search(r'^[ \t]*Pieces:[ \t]*([^\r\n]*)', part, re.M)
             if match:
                 indices.update(map(int, match[1].split()))
     pieces = []

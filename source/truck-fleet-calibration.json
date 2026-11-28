@@ -1,0 +1,1515 @@
+{
+  "trk_volvo_fh16_2012_cabin_a": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8657,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-03 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh16_2012/cabin/globe_xl.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_iveco_stralis_cabin_a": {
+    "stripe_height_m": 2.0,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.1052,
+      "width_m": 1.4,
+      "top_m": 1.66,
+      "coverage": 0.995047
+    },
+    "caption": "TK-06 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/iveco_stralis/truck.pim",
+    "variant": "a_cabin",
+    "roof_boxes": [
+      [
+        1510.0,
+        360.0,
+        2270.0,
+        505.0
+      ]
+    ]
+  },
+  "trk_man_tgx_euro6_cabin_a": {
+    "stripe_height_m": 2.125,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8729,
+      "width_m": 1.1,
+      "top_m": 2.025,
+      "coverage": 0.997045
+    },
+    "caption": "TK-10 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/man_tgx_euro6/cab_xxl.pim",
+    "variant": "eu",
+    "roof_boxes": [
+      [
+        1670.0,
+        1780.0,
+        2370.0,
+        1930.0
+      ]
+    ]
+  },
+  "h8_scania_s_2016_cab": {
+    "stripe_height_m": 2.167,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.9174,
+      "width_m": 1.2,
+      "top_m": 2.067,
+      "coverage": 0.997159
+    },
+    "caption": "TK-01 / HEAVY SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/scania_2016/cabin/cab_s_high_8x4.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        440.0,
+        450.0,
+        1230.0,
+        1400.0
+      ],
+      [
+        520.0,
+        800.0,
+        1170.0,
+        1150.0
+      ],
+      [
+        2840.0,
+        450.0,
+        3630.0,
+        1400.0
+      ],
+      [
+        2920.0,
+        800.0,
+        3570.0,
+        1150.0
+      ]
+    ]
+  },
+  "md_mercedes_actros_megaspace": {
+    "stripe_height_m": 2.435,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.7249,
+      "width_m": 1.65,
+      "top_m": 2.255,
+      "coverage": 0.995556
+    },
+    "caption": "TK-21 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/mercedes_actros_2009/cabin_a.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        2960.0,
+        3460.0,
+        3600.0,
+        3610.0
+      ]
+    ]
+  },
+  "scania-s-high-roof": {
+    "stripe_height_m": 1.989,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.0924,
+      "width_m": 1.3,
+      "top_m": 1.889,
+      "coverage": 0.997881
+    },
+    "caption": "TK-01 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/scania_2016/cabin/cab_s_high.pim",
+    "variant": "Default",
+    "roof_boxes": []
+  },
+  "scania-s-normal-roof": {
+    "stripe_height_m": 1.989,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.0924,
+      "width_m": 1.3,
+      "top_m": 1.889,
+      "coverage": 0.997881
+    },
+    "caption": "TK-01 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/scania_2016/cabin/cab_s_low.pim",
+    "variant": "Default",
+    "roof_boxes": []
+  },
+  "trk_volvo_fh16_cabin_a": {
+    "stripe_height_m": 2.074,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.0657,
+      "width_m": 1.65,
+      "top_m": 1.974,
+      "coverage": 1.0
+    },
+    "caption": "TK-02 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh16_2009/cabin/cab_ab.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        2980.0,
+        3000.0,
+        3600.0,
+        3300.0
+      ]
+    ]
+  },
+  "trk_volvo_fh16_cabin_b": {
+    "stripe_height_m": 2.074,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.0657,
+      "width_m": 1.65,
+      "top_m": 1.974,
+      "coverage": 1.0
+    },
+    "caption": "TK-02 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh16_2009/cabin/cab_b.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        2980.0,
+        3000.0,
+        3600.0,
+        3300.0
+      ]
+    ]
+  },
+  "trk_volvo_fh16_cabin_c": {
+    "stripe_height_m": 2.074,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.0657,
+      "width_m": 1.65,
+      "top_m": 1.974,
+      "coverage": 1.0
+    },
+    "caption": "TK-02 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh16_2009/cabin/cab_c.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        2980.0,
+        3000.0,
+        3600.0,
+        3300.0
+      ]
+    ]
+  },
+  "trk_volvo_fh16_2012_cabin_b": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8657,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-03 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh16_2012/cabin/globe.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh16_2012_cabin_c": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8657,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-03 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh16_2012/cabin/sleeper.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh_2021_cabin_a": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8657,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-04 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh_2021/cabin/globe_xl_2021.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh_2021_cabin_b": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8657,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-04 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh_2021/cabin/globe_2021.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh_2021_cabin_c": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8657,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-04 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh_2021/cabin/sleeper_2021.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh_2024_cabin_a": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.7698,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-05 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh_2024/cabin/globe_xxl_2024.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh_2024_cabin_a_aero": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8244,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-05 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh_2024/cabin/globe_xxl_aero_2024.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh_2024_cabin_b": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8948,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-05 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh_2024/cabin/globe_xl_2024.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh_2024_cabin_c": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8948,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-05 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh_2024/cabin/globe_2024.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh_2024_cabin_c_aero": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.9494,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-05 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh_2024/cabin/globe_aero_2024.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh_2024_cabin_d": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8948,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-05 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh_2024/cabin/sleeper_2024.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_volvo_fh_2024_cabin_d_aero": {
+    "stripe_height_m": 2.155,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.9494,
+      "width_m": 1.65,
+      "top_m": 2.055,
+      "fit_coverage_before_offset": 1.0
+    },
+    "caption": "TK-05 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/volvo_fh_2024/cabin/sleeper_aero_2024.pim",
+    "variant": "default",
+    "logo_offset_m": [
+      0.1,
+      0
+    ],
+    "roof_boxes": [
+      [
+        1620.0,
+        1380.0,
+        2380.0,
+        1510.0
+      ]
+    ]
+  },
+  "trk_iveco_stralis_cabin_b": {
+    "stripe_height_m": 2.0,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.1052,
+      "width_m": 1.4,
+      "top_m": 1.66,
+      "coverage": 0.995047
+    },
+    "caption": "TK-06 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/iveco_stralis/truck.pim",
+    "variant": "b_cabin",
+    "roof_boxes": [
+      [
+        1510.0,
+        360.0,
+        2270.0,
+        505.0
+      ]
+    ]
+  },
+  "trk_iveco_stralis_cabin_c": {
+    "stripe_height_m": 2.0,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.1052,
+      "width_m": 1.4,
+      "top_m": 1.66,
+      "coverage": 0.995047
+    },
+    "caption": "TK-06 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/iveco_stralis/truck.pim",
+    "variant": "c_cabin",
+    "roof_boxes": [
+      [
+        1510.0,
+        360.0,
+        2270.0,
+        505.0
+      ]
+    ]
+  },
+  "trk_iveco_hiway_cabin_a": {
+    "stripe_height_m": 2.0,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.393,
+      "width_m": 1.65,
+      "top_m": 1.9,
+      "coverage": 0.996111
+    },
+    "caption": "TK-07 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/iveco_hiway/truck.pim",
+    "variant": "a_cabin",
+    "roof_boxes": [
+      [
+        1610.0,
+        520.0,
+        2300.0,
+        740.0
+      ]
+    ]
+  },
+  "trk_iveco_sway_cabin_a": {
+    "stripe_height_m": 2.13,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8185,
+      "width_m": 1.05,
+      "top_m": 2.03,
+      "coverage": 0.996156
+    },
+    "caption": "TK-08 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/iveco_sway/cabin/cab_as.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1650.0,
+        1560.0,
+        2300.0,
+        1710.0
+      ]
+    ]
+  },
+  "trk_man_tgx_cabin_a": {
+    "stripe_height_m": 2.116,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.3432,
+      "width_m": 1.1,
+      "top_m": 2.016,
+      "coverage": 0.995909
+    },
+    "caption": "TK-09 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/man_tgx/cabin/cab_a.pim",
+    "variant": "eu",
+    "roof_boxes": [
+      [
+        1550.0,
+        480.0,
+        2330.0,
+        650.0
+      ]
+    ]
+  },
+  "trk_man_tgx_cabin_b": {
+    "stripe_height_m": 2.116,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.3432,
+      "width_m": 1.1,
+      "top_m": 2.016,
+      "coverage": 0.995909
+    },
+    "caption": "TK-09 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/man_tgx/cabin/cab_b.pim",
+    "variant": "eu",
+    "roof_boxes": [
+      [
+        1550.0,
+        480.0,
+        2330.0,
+        650.0
+      ]
+    ]
+  },
+  "trk_man_tgx_cabin_c": {
+    "stripe_height_m": 2.116,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.3432,
+      "width_m": 1.1,
+      "top_m": 2.016,
+      "coverage": 0.995909
+    },
+    "caption": "TK-09 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/man_tgx/cabin/cab_c.pim",
+    "variant": "eu",
+    "roof_boxes": [
+      [
+        1550.0,
+        480.0,
+        2330.0,
+        650.0
+      ]
+    ]
+  },
+  "trk_man_tgx_euro6_cabin_b": {
+    "stripe_height_m": 2.125,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8729,
+      "width_m": 1.1,
+      "top_m": 2.025,
+      "coverage": 0.997045
+    },
+    "caption": "TK-10 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/man_tgx_euro6/cab_xlx.pim",
+    "variant": "eu",
+    "roof_boxes": [
+      [
+        1670.0,
+        1780.0,
+        2370.0,
+        1930.0
+      ]
+    ]
+  },
+  "trk_man_tgx_euro6_cabin_c": {
+    "stripe_height_m": 2.125,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8729,
+      "width_m": 1.1,
+      "top_m": 2.025,
+      "coverage": 0.997045
+    },
+    "caption": "TK-10 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/man_tgx_euro6/cab_xl.pim",
+    "variant": "eu",
+    "roof_boxes": [
+      [
+        1670.0,
+        1780.0,
+        2370.0,
+        1930.0
+      ]
+    ]
+  },
+  "trk_man_tgx_2020_cabin_a": {
+    "stripe_height_m": 2.235,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8211,
+      "width_m": 1.35,
+      "top_m": 2.135,
+      "coverage": 0.995296
+    },
+    "caption": "TK-11 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/man_tgx_2020/cabin/cab_gx.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1710.0,
+        1040.0,
+        2380.0,
+        1190.0
+      ]
+    ]
+  },
+  "trk_man_tgx_2020_cabin_b": {
+    "stripe_height_m": 2.235,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8211,
+      "width_m": 1.35,
+      "top_m": 2.135,
+      "coverage": 0.995296
+    },
+    "caption": "TK-11 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/man_tgx_2020/cabin/cab_gm.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1710.0,
+        1040.0,
+        2380.0,
+        1190.0
+      ]
+    ]
+  },
+  "trk_man_tgx_2020_cabin_c": {
+    "stripe_height_m": 2.235,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8211,
+      "width_m": 1.35,
+      "top_m": 2.135,
+      "coverage": 0.995296
+    },
+    "caption": "TK-11 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/man_tgx_2020/cabin/cab_gn.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1710.0,
+        1040.0,
+        2380.0,
+        1190.0
+      ]
+    ]
+  },
+  "trk_renault_magnum_cabin_a": {
+    "stripe_height_m": 2.211,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.6916,
+      "width_m": 1.65,
+      "top_m": 2.111,
+      "coverage": 0.995606
+    },
+    "caption": "TK-12 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/renault_magnum_2009/truck.pim",
+    "variant": "cabin",
+    "roof_boxes": [
+      [
+        3080.0,
+        3010.0,
+        3700.0,
+        3290.0
+      ]
+    ]
+  },
+  "trk_renault_premium_cabin_a": {
+    "stripe_height_m": 2.06,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.0486,
+      "width_m": 1.35,
+      "top_m": 1.96,
+      "coverage": 0.999627
+    },
+    "caption": "TK-13 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/renault_premium/truck.pim",
+    "variant": "cabin_a",
+    "roof_boxes": [
+      [
+        1590.0,
+        460.0,
+        2280.0,
+        605.0
+      ]
+    ]
+  },
+  "trk_renault_premium_cabin_b": {
+    "logo_manual": {
+      "z_center_m": -1.85,
+      "width_m": 0.8,
+      "top_m": 2.0
+    },
+    "roof_boxes": [
+      [
+        1590.0,
+        460.0,
+        2280.0,
+        605.0
+      ]
+    ],
+    "logo_offset_m": [
+      0,
+      0
+    ],
+    "stripe_height_m": 2.06,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.85,
+      "width_m": 0.8,
+      "top_m": 2.0
+    },
+    "caption": "TK-13 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/renault_premium/truck.pim",
+    "variant": "cabin_b"
+  },
+  "trk_renault_t_cabin_a": {
+    "stripe_height_m": 2.356,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.7725,
+      "width_m": 1.55,
+      "top_m": 2.256,
+      "coverage": 0.995741
+    },
+    "caption": "TK-14 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/renault_t/cabin/cabin_a.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        1760.0,
+        2440.0,
+        2410.0,
+        2620.0
+      ]
+    ]
+  },
+  "trk_renault_t_cabin_b": {
+    "stripe_height_m": 2.115,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.7711,
+      "width_m": 1.55,
+      "top_m": 2.015,
+      "coverage": 0.995911
+    },
+    "caption": "TK-14 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/renault_t/cabin/cabin_b.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        1760.0,
+        2440.0,
+        2410.0,
+        2620.0
+      ]
+    ]
+  },
+  "trk_renault_etech_t_cabin_a": {
+    "stripe_height_m": 2.115,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.7711,
+      "width_m": 1.55,
+      "top_m": 2.015,
+      "coverage": 0.995911
+    },
+    "caption": "TK-15 / ALUMNI SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/renault_etech_t/cabin/cabin_b.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        1760.0,
+        2440.0,
+        2410.0,
+        2620.0
+      ]
+    ]
+  },
+  "h8_mercedes_actros2014_cab": {
+    "stripe_height_m": 2.29,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.9757,
+      "width_m": 1.35,
+      "top_m": 2.19,
+      "coverage": 0.996864
+    },
+    "caption": "TK-16 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/mercedes_actros_2014/cabin_8x4.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        1400.0,
+        2180.0,
+        2000.0,
+        2810.0
+      ],
+      [
+        2100.0,
+        2180.0,
+        2690.0,
+        2810.0
+      ],
+      [
+        1490.0,
+        2420.0,
+        1900.0,
+        2630.0
+      ],
+      [
+        2190.0,
+        2420.0,
+        2600.0,
+        2630.0
+      ]
+    ]
+  },
+  "h8_scania_r_cab": {
+    "stripe_height_m": 2.311,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.089,
+      "width_m": 1.65,
+      "top_m": 2.211,
+      "coverage": 0.995455
+    },
+    "caption": "TK-17 / HEAVY SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/scania_rcab_2009/8x4.pim",
+    "variant": "rc_cab_84",
+    "roof_boxes": [
+      [
+        3000.0,
+        3480.0,
+        3600.0,
+        3660.0
+      ]
+    ]
+  },
+  "h8_scania_r_2016_cab": {
+    "stripe_height_m": 2.011,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.9174,
+      "width_m": 1.2,
+      "top_m": 1.911,
+      "coverage": 0.99697
+    },
+    "caption": "TK-18 / HEAVY SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/scania_2016/cabin/cab_r_high_8x4.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        440.0,
+        450.0,
+        1230.0,
+        1400.0
+      ],
+      [
+        520.0,
+        800.0,
+        1170.0,
+        1150.0
+      ],
+      [
+        2840.0,
+        450.0,
+        3630.0,
+        1400.0
+      ],
+      [
+        2920.0,
+        800.0,
+        3570.0,
+        1150.0
+      ]
+    ]
+  },
+  "h8_scania_streamline_cab": {
+    "stripe_height_m": 2.311,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -2.089,
+      "width_m": 1.65,
+      "top_m": 2.211,
+      "coverage": 0.995455
+    },
+    "caption": "TK-19 / HEAVY SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/scania_rcab_2009/8x4.pim",
+    "variant": "sl_cab_84",
+    "roof_boxes": [
+      [
+        3000.0,
+        3480.0,
+        3600.0,
+        3660.0
+      ]
+    ]
+  },
+  "h8_daf_2021_xf": {
+    "stripe_height_m": 2.275,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.7597,
+      "width_m": 1.35,
+      "top_m": 2.175,
+      "coverage": 0.995818
+    },
+    "caption": "TK-20 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_2021/cabin/cab_low.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1650.0,
+        1040.0,
+        2350.0,
+        1180.0
+      ]
+    ]
+  },
+  "h8_daf_2021_xg": {
+    "stripe_height_m": 2.277,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.758,
+      "width_m": 1.35,
+      "top_m": 2.177,
+      "coverage": 0.99537
+    },
+    "caption": "TK-20 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_2021/cabin/cab_mid.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1650.0,
+        1040.0,
+        2350.0,
+        1180.0
+      ]
+    ]
+  },
+  "h8_daf_2021_xg_plus": {
+    "stripe_height_m": 2.277,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.758,
+      "width_m": 1.35,
+      "top_m": 2.177,
+      "coverage": 0.99537
+    },
+    "caption": "TK-20 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_2021/cabin/cab_hi.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1650.0,
+        1040.0,
+        2350.0,
+        1180.0
+      ]
+    ]
+  },
+  "md_mercedes_actros_cabin_l": {
+    "stripe_height_m": 2.132,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.652,
+      "width_m": 1.65,
+      "top_m": 1.992,
+      "coverage": 0.995152
+    },
+    "caption": "TK-21 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/mercedes_actros_2009/cabin_b.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        2960.0,
+        3460.0,
+        3600.0,
+        3610.0
+      ]
+    ]
+  },
+  "md_mercedes_actros_cabin_l_lw": {
+    "stripe_height_m": 2.132,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.9269,
+      "width_m": 1.65,
+      "top_m": 1.952,
+      "coverage": 1.0
+    },
+    "caption": "TK-21 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/mercedes_actros_2009/cabin_c.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        2960.0,
+        3460.0,
+        3600.0,
+        3610.0
+      ]
+    ]
+  },
+  "md_mercedes_actros2014_gigaspace": {
+    "stripe_height_m": 2.29,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8257,
+      "width_m": 1.35,
+      "top_m": 2.19,
+      "coverage": 0.996864
+    },
+    "caption": "TK-16 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/mercedes_actros_2014/cabin_a.pim",
+    "variant": "default",
+    "roof_boxes": [],
+    "omit_roof_cells": true,
+    "logo_manual": null,
+    "logo_offset_m": [
+      0,
+      0
+    ]
+  },
+  "md_mercedes_actros2014_bigspace": {
+    "stripe_height_m": 2.29,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8257,
+      "width_m": 1.35,
+      "top_m": 2.19,
+      "coverage": 0.996864
+    },
+    "caption": "TK-16 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/mercedes_actros_2014/cabin_b.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        430.0,
+        1770.0,
+        950.0,
+        2010.0
+      ]
+    ]
+  },
+  "md_mercedes_actros2014_streamspace": {
+    "stripe_height_m": 2.29,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.8257,
+      "width_m": 1.35,
+      "top_m": 2.19,
+      "coverage": 0.996864
+    },
+    "caption": "TK-16 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/mercedes_actros_2014/cabin_c.pim",
+    "variant": "default",
+    "roof_boxes": [
+      [
+        430.0,
+        1770.0,
+        950.0,
+        2010.0
+      ]
+    ]
+  },
+  "md_daf_xf_super_s_cab": {
+    "stripe_height_m": 2.202,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.6852,
+      "width_m": 1.65,
+      "top_m": 2.102,
+      "coverage": 1.0
+    },
+    "caption": "TK-22 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_xf/truck.pim",
+    "variant": "a_cabin",
+    "roof_boxes": [],
+    "omit_roof_cells": true,
+    "logo_manual": null,
+    "logo_offset_m": [
+      0,
+      0
+    ]
+  },
+  "md_daf_xf_s_cab_plus": {
+    "stripe_height_m": 2.202,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.6852,
+      "width_m": 1.65,
+      "top_m": 2.102,
+      "coverage": 1.0
+    },
+    "caption": "TK-22 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_xf/truck.pim",
+    "variant": "b_cabin",
+    "roof_boxes": [
+      [
+        3040.0,
+        3180.0,
+        3470.0,
+        3380.0
+      ]
+    ]
+  },
+  "md_daf_xf_space_cab": {
+    "stripe_height_m": 2.202,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.6852,
+      "width_m": 1.65,
+      "top_m": 2.102,
+      "coverage": 1.0
+    },
+    "caption": "TK-22 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_xf/truck.pim",
+    "variant": "c_b_cabin",
+    "roof_boxes": [
+      [
+        3040.0,
+        3180.0,
+        3470.0,
+        3380.0
+      ]
+    ]
+  },
+  "md_daf_xf_euro6_superspace": {
+    "stripe_height_m": 2.454,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.5272,
+      "width_m": 1.65,
+      "top_m": 2.274,
+      "coverage": 0.995152
+    },
+    "caption": "TK-23 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_xf_euro6/truck.pim",
+    "variant": "cabin_a",
+    "roof_boxes": [],
+    "omit_roof_cells": true,
+    "logo_manual": null,
+    "logo_offset_m": [
+      0,
+      0
+    ]
+  },
+  "md_daf_xf_euro6_spacespoiler": {
+    "stripe_height_m": 2.454,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.5272,
+      "width_m": 1.65,
+      "top_m": 2.274,
+      "coverage": 0.995152
+    },
+    "caption": "TK-23 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_xf_euro6/truck.pim",
+    "variant": "cabin_b",
+    "roof_boxes": []
+  },
+  "md_daf_xf_euro6_space": {
+    "stripe_height_m": 2.454,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.5272,
+      "width_m": 1.65,
+      "top_m": 2.274,
+      "coverage": 0.995152
+    },
+    "caption": "TK-23 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_xf_euro6/truck.pim",
+    "variant": "cabin_c",
+    "roof_boxes": []
+  },
+  "md_daf_2021_xg_plus": {
+    "stripe_height_m": 2.277,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.758,
+      "width_m": 1.35,
+      "top_m": 2.177,
+      "coverage": 0.99537
+    },
+    "caption": "TK-20 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_2021/cabin/cab_hi.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1650.0,
+        1040.0,
+        2350.0,
+        1180.0
+      ]
+    ]
+  },
+  "md_daf_2021_xg": {
+    "stripe_height_m": 2.277,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.758,
+      "width_m": 1.35,
+      "top_m": 2.177,
+      "coverage": 0.99537
+    },
+    "caption": "TK-20 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_2021/cabin/cab_mid.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1650.0,
+        1040.0,
+        2350.0,
+        1180.0
+      ]
+    ]
+  },
+  "md_daf_2021_xf": {
+    "stripe_height_m": 2.275,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.7597,
+      "width_m": 1.35,
+      "top_m": 2.175,
+      "coverage": 0.995818
+    },
+    "caption": "TK-20 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_2021/cabin/cab_low.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1650.0,
+        1040.0,
+        2350.0,
+        1180.0
+      ]
+    ]
+  },
+  "md_daf_xd_slh": {
+    "stripe_height_m": 2.102,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.6116,
+      "width_m": 1.35,
+      "top_m": 1.922,
+      "coverage": 0.996416
+    },
+    "caption": "TK-24 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_xd/cabin/cab_slh.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1750.0,
+        1610.0,
+        2270.0,
+        1715.0
+      ]
+    ]
+  },
+  "md_daf_xd_sl": {
+    "stripe_height_m": 2.102,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.6116,
+      "width_m": 1.35,
+      "top_m": 1.922,
+      "coverage": 0.996416
+    },
+    "caption": "TK-24 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_xd/cabin/cab_sl.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1750.0,
+        1610.0,
+        2270.0,
+        1715.0
+      ]
+    ]
+  },
+  "md_daf_xd_day": {
+    "stripe_height_m": 2.102,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.9616,
+      "width_m": 1.2,
+      "top_m": 1.842,
+      "coverage": 0.995076
+    },
+    "caption": "TK-24 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_xd/cabin/cab_day.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1750.0,
+        1610.0,
+        2270.0,
+        1715.0
+      ]
+    ]
+  },
+  "md_daf_xf_electric_slh": {
+    "stripe_height_m": 2.275,
+    "stripe_width_m": 0.045,
+    "logo": {
+      "z_center_m": -1.4847,
+      "width_m": 1.05,
+      "top_m": 2.175,
+      "coverage": 0.996776
+    },
+    "caption": "TK-25 / SOLAR SUPPORT",
+    "paint_uv_alias": "_TEXCOORD1",
+    "model": "vehicle/truck/daf_xf_electric/cabin/cab_slh.pim",
+    "variant": "Default",
+    "roof_boxes": [
+      [
+        1650.0,
+        1040.0,
+        2350.0,
+        1180.0
+      ]
+    ]
+  }
+}

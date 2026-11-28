@@ -1,0 +1,99 @@
+{
+  "fleet_volvo_fh_2024_s_deflector_c83507_2155": {
+    "model": "vehicle/truck/volvo_fh_2024/accessory/s_deflector/stock_xxl.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.155,
+    "paint_uv_alias": "_TEXCOORD1"
+  },
+  "fleet_man_tgx_euro6_f_wnd_frame_b86562_2125": {
+    "model": "vehicle/truck/upgrade/f_wnd_frame/man_tgx_euro6/paint.pim",
+    "variant": "eu",
+    "look": "default",
+    "stripe_height_m": 2.125,
+    "paint_uv_alias": "_TEXCOORD1"
+  },
+  "fleet_man_tgx_euro6_s_strip_e4138d_2125": {
+    "model": "vehicle/truck/upgrade/s_strip/man_tgx_euro6/paint.pim",
+    "variant": "eu",
+    "look": "default",
+    "stripe_height_m": 2.125,
+    "paint_uv_alias": "_TEXCOORD1"
+  },
+  "fleet_renault_t_s_panel_b47c83_2356": {
+    "model": "vehicle/truck/renault_t/accessory/s_panel/hi_paint.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.356,
+    "paint_uv_alias": "_TEXCOORD1"
+  },
+  "fleet_renault_t_s_panel_4faa01_2115": {
+    "model": "vehicle/truck/renault_t/accessory/s_panel/hi_paint2.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.115,
+    "paint_uv_alias": "_TEXCOORD1"
+  },
+  "fleet_renault_etech_t_filter_20eb85_2115": {
+    "model": "vehicle/truck/renault_etech_t/accessory/filter/paint.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.115,
+    "paint_uv_alias": "_TEXCOORD1"
+  },
+  "fleet_renault_etech_t_s_panel_8545bf_2115": {
+    "model": "vehicle/truck/renault_etech_t/accessory/s_panel/low_paint.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.115,
+    "paint_uv_alias": "_TEXCOORD1"
+  },
+  "fleet_mercedes_actros2014_chassis_b4bf64_2290": {
+    "model": "vehicle/truck/mercedes_actros_2014/chs_8x4.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.29,
+    "paint_uv_alias": "_TEXCOORD1",
+    "kind": "heavy chassis"
+  },
+  "fleet_scania_r_2016_chassis_6920f0_2011": {
+    "model": "vehicle/truck/scania_2016/chassis/chs_r_8x4.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.011,
+    "paint_uv_alias": "_TEXCOORD1",
+    "kind": "heavy chassis"
+  },
+  "fleet_scania_s_2016_chassis_0ec1bd_2167": {
+    "model": "vehicle/truck/scania_2016/chassis/chs_s_8x4.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.167,
+    "paint_uv_alias": "_TEXCOORD1",
+    "kind": "heavy chassis"
+  },
+  "fleet_volvo_fh16_2012_chassis_9c0108_2155": {
+    "model": "vehicle/truck/volvo_fh16_2012/chassis/chs_8x4.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.155,
+    "paint_uv_alias": "_TEXCOORD1",
+    "kind": "heavy chassis"
+  },
+  "fleet_volvo_fh_2021_chassis_a008f9_2155": {
+    "model": "vehicle/truck/volvo_fh_2021/chassis/chs_8x4.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.155,
+    "paint_uv_alias": "_TEXCOORD1",
+    "kind": "heavy chassis"
+  },
+  "fleet_volvo_fh_2024_chassis_659f14_2155": {
+    "model": "vehicle/truck/volvo_fh_2024/chassis/chs_8x4.pim",
+    "variant": "default",
+    "look": "default",
+    "stripe_height_m": 2.155,
+    "paint_uv_alias": "_TEXCOORD1",
+    "kind": "heavy chassis"
+  }
+}

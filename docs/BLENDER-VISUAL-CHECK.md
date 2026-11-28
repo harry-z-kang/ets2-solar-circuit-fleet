@@ -25,6 +25,18 @@ The second command writes a local HTML gallery and contact sheets. Other vehicle
 
 `--flat` uses unlit paint colors for checking the artwork without highlights. `--scene-only` builds the scene without rendering. `--blender` selects another executable. All output must remain under this project's ignored `work/` folder.
 
+## Check the remaining truck fleet
+
+The truck inspection configuration contains the other 76 paint definitions, including standard cabins and supported heavy chassis. It selects native body-painted options where available and includes required panels, separate DAF door meshes, and nested accessory pins. Attachment pins are filtered by the visible native variant, so left- and right-hand-drive duplicates are not mixed. Unavailable transparent decal overlays are omitted instead of appearing as opaque gray panels.
+
+```powershell
+.venv/Scripts/python.exe source/prepare_blender_models.py --config source/blender-fleet-vehicles.json
+.venv/Scripts/python.exe source/blender_qa.py --all --config source/blender-fleet-vehicles.json --output work/truck-fleet --views left,right,front-left,front-right --width 1120 --samples 8
+.venv/Scripts/python.exe source/validate_truck_fleet.py --renders work/truck-fleet
+```
+
+The original four-vehicle configuration remains the default. Use `--config` to select the fleet configuration explicitly. These are representative inspection assemblies, not saved game profiles; some optional steps, handles or mirrors can be absent if their attachment requires an unconfigured interior. Plastic/chrome trim retains its own materials.
+
 ## Edit, rebuild, inspect
 
 ```powershell

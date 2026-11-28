@@ -11,7 +11,7 @@ import bpy
 from mathutils import Vector
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from scs_midformat import locators, read_model, transform
+from scs_midformat import locators, read_model, transform, attachment as part_attachment
 
 ROOT = Path(__file__).resolve().parent.parent
 IMAGES = {}
@@ -92,7 +92,7 @@ def material(args, definition, paint):
             uv.uv_map = '_TEXCOORD1' if paint else '_TEXCOORD0'
             links.new(uv.outputs['UV'], tex.inputs['Vector'])
             links.new(tex.outputs['Color'], shader.inputs['Base Color'])
-            if re.search(r'\.a(?:\.|$)', effect):
+            if re.search(r'\.(?:a|over)(?:\.|$)', effect):
                 links.new(tex.outputs['Alpha'], shader.inputs['Alpha'])
                 mat.surface_render_method = 'DITHERED'
             if paint and args.flat:
@@ -124,13 +124,17 @@ def import_model(args, part, attachment=None, label=None):
     if key not in MODELS:
         MODELS[key] = read_model(*key)
     definitions, pieces = MODELS[key]
-    texture = paint_file(args, part.get('texture'))
+    has_paint = any('truckpaint' in definitions[p['material']]['effect'] for p in pieces)
+    texture = paint_file(args, part.get('texture')) if has_paint else None
     collection = bpy.data.collections.new(label or part['model'])
     bpy.context.scene.collection.children.link(collection)
     count, triangles = 0, 0
     for piece in pieces:
         definition = definitions[piece['material']]
         if 'shadow' in definition['effect'] or 'glass_int' in definition['alias']:
+            continue
+        if '.over' in definition['effect'] and not resolve_base(args, definition['textures'].get('texture_base')):
+            REPORT['warnings'].append('Omitted unavailable decal overlay: '+definition['alias'])
             continue
         streams, aliases = piece['streams'], piece['aliases']
         if texture and 'truckpaint' in definition['effect'] and '_TEXCOORD1' not in aliases:
@@ -159,7 +163,8 @@ def import_model(args, part, attachment=None, label=None):
         obj['scs_piece'] = piece['index']
         count += 1
         triangles += len(piece['triangles'])
-    REPORT['models'].append({'model': part['model'], 'variant': key[1], 'look': key[2], 'objects': count, 'triangles': triangles, 'attached': attachment is not None})
+    REPORT['models'].append({'model': part['model'], 'variant': key[1], 'look': key[2], 'objects': count, 'triangles': triangles, 'attached': attachment is not None,
+                             'paint_texture': texture.stem if texture else None})
 
 
 def area(name, location, energy, size, target):
@@ -192,6 +197,7 @@ def main():
     for name in ['vehicle', 'models', 'output', 'texture-cache', 'texture-dir', 'views']:
         parser.add_argument('--'+name)
     parser.add_argument('--width', type=int, default=1440)
+    parser.add_argument('--config',type=Path,default=ROOT/'source/blender-vehicles.json')
     parser.add_argument('--samples', type=int, default=16)
     parser.add_argument('--flat', action='store_true')
     parser.add_argument('--scene-only', action='store_true')
@@ -203,20 +209,15 @@ def main():
             setattr(args, name, Path(getattr(args, name)))
     destination = args.output/args.vehicle/('flat' if args.flat else 'studio')
     destination.mkdir(parents=True, exist_ok=True)
-    config = json.loads((ROOT/'source/blender-vehicles.json').read_text())[args.vehicle]
+    config = json.loads(args.config.read_text())[args.vehicle]
+    REPORT['configuration_sha256'] = hashlib.sha256(json.dumps(config,sort_keys=True).encode()).hexdigest()
     bpy.ops.object.select_all(action='SELECT')
     bpy.ops.object.delete(use_global=False)
-    main_locators = locators(args.models/config['main'])
-    chassis_part = next((p for p in config['parts'] if p.get('wheel_root')), None)
-    chassis_locators = locators(args.models/chassis_part['model']) if chassis_part else {}
     for part in config['parts']:
-        attachment = None
-        if part.get('locator'):
-            source_locators = chassis_locators if part.get('locator_root') == 'chassis' else main_locators
-            attachment = source_locators[part['locator']]
+        attachment = part_attachment(args.models, config, part)
         import_model(args, part, attachment)
         if part.get('wheel_root'):
-            for name, locator in locators(args.models/part['model']).items():
+            for name, locator in locators(args.models/part['model'],part.get('variant','default')).items():
                 match = re.fullmatch(r'wheel_([frab])_\d+(?:_\d+)?', name)
                 if match:
                     axle = 'front' if match[1] in ['f', 'a'] else 'rear'

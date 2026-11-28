@@ -7,7 +7,8 @@
     ],
     "mip_levels": 13,
     "format": "DXT5 / BC3",
-    "template": "scania.s_2016__Cabin A (High Roof).dds"
+    "template": "scania.s_2016__Cabin A (High Roof).dds",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "scania-s-normal-roof",
@@ -17,7 +18,8 @@
     ],
     "mip_levels": 13,
     "format": "DXT5 / BC3",
-    "template": "scania.s_2016__Cabin B (Normal Roof).dds"
+    "template": "scania.s_2016__Cabin B (Normal Roof).dds",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "scania-s-sideskirts-4x",
@@ -203,7 +205,8 @@
     "template": "ets/scs/volvo.fh16/Cabin A (Globetrotter XL).dds",
     "vehicle_id": "volvo.fh16",
     "cabin": "Globetrotter XL",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh16_cabin_b",
@@ -216,7 +219,8 @@
     "template": "ets/scs/volvo.fh16/Cabin B (Globetrotter).dds",
     "vehicle_id": "volvo.fh16",
     "cabin": "Globetrotter",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh16_cabin_c",
@@ -229,7 +233,8 @@
     "template": "ets/scs/volvo.fh16/Cabin C (Sleeper).dds",
     "vehicle_id": "volvo.fh16",
     "cabin": "Sleeper",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh16_2012_cabin_a",
@@ -242,7 +247,8 @@
     "template": "ets/scs/volvo.fh16_2012/Cabin A (Globetrotter XL).dds",
     "vehicle_id": "volvo.fh16_2012",
     "cabin": "Globetrotter XL",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh16_2012_cabin_b",
@@ -255,7 +261,8 @@
     "template": "ets/scs/volvo.fh16_2012/Cabin B (Globetrotter).dds",
     "vehicle_id": "volvo.fh16_2012",
     "cabin": "Globetrotter",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh16_2012_cabin_c",
@@ -268,7 +275,8 @@
     "template": "ets/scs/volvo.fh16_2012/Cabin C (Sleeper).dds",
     "vehicle_id": "volvo.fh16_2012",
     "cabin": "Sleeper",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh16_2012_side_deflectors_8x",
@@ -307,7 +315,8 @@
     "template": "ets/scs/volvo.fh_2021/Cabin A (Globetrotter XL).dds",
     "vehicle_id": "volvo.fh_2021",
     "cabin": "Globetrotter XL",
-    "mount": "dlc_volvo_fh_2021"
+    "mount": "dlc_volvo_fh_2021",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh_2021_cabin_b",
@@ -320,7 +329,8 @@
     "template": "ets/scs/volvo.fh_2021/Cabin B (Globetrotter).dds",
     "vehicle_id": "volvo.fh_2021",
     "cabin": "Globetrotter",
-    "mount": "dlc_volvo_fh_2021"
+    "mount": "dlc_volvo_fh_2021",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh_2021_cabin_c",
@@ -333,7 +343,8 @@
     "template": "ets/scs/volvo.fh_2021/Cabin C (Sleeper).dds",
     "vehicle_id": "volvo.fh_2021",
     "cabin": "Sleeper",
-    "mount": "dlc_volvo_fh_2021"
+    "mount": "dlc_volvo_fh_2021",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh_2021_side_deflectors_8x",
@@ -372,7 +383,8 @@
     "template": "ets/scs/volvo.fh_2024/Cabin A (Globetrotter XXL).dds",
     "vehicle_id": "volvo.fh_2024",
     "cabin": "Globetrotter XXL",
-    "mount": "dlc_volvo_fh_2024"
+    "mount": "dlc_volvo_fh_2024",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh_2024_cabin_a_aero",
@@ -385,7 +397,8 @@
     "template": "ets/scs/volvo.fh_2024/Cabin A Aero (Aero Globetrotter XXL).dds",
     "vehicle_id": "volvo.fh_2024",
     "cabin": "Aero Globetrotter XXL",
-    "mount": "dlc_volvo_fh_2024"
+    "mount": "dlc_volvo_fh_2024",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh_2024_cabin_b",
@@ -398,7 +411,8 @@
     "template": "ets/scs/volvo.fh_2024/Cabin B (Globetrotter XL).dds",
     "vehicle_id": "volvo.fh_2024",
     "cabin": "Globetrotter XL",
-    "mount": "dlc_volvo_fh_2024"
+    "mount": "dlc_volvo_fh_2024",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh_2024_cabin_b_aero",
@@ -425,7 +439,8 @@
     "template": "ets/scs/volvo.fh_2024/Cabin C (Globetrotter).dds",
     "vehicle_id": "volvo.fh_2024",
     "cabin": "Globetrotter",
-    "mount": "dlc_volvo_fh_2024"
+    "mount": "dlc_volvo_fh_2024",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh_2024_cabin_c_aero",
@@ -438,7 +453,8 @@
     "template": "ets/scs/volvo.fh_2024/Cabin C Aero (Aero Globetrotter).dds",
     "vehicle_id": "volvo.fh_2024",
     "cabin": "Aero Globetrotter",
-    "mount": "dlc_volvo_fh_2024"
+    "mount": "dlc_volvo_fh_2024",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh_2024_cabin_d",
@@ -451,7 +467,8 @@
     "template": "ets/scs/volvo.fh_2024/Cabin D (Sleeper).dds",
     "vehicle_id": "volvo.fh_2024",
     "cabin": "Sleeper",
-    "mount": "dlc_volvo_fh_2024"
+    "mount": "dlc_volvo_fh_2024",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh_2024_cabin_d_aero",
@@ -464,7 +481,8 @@
     "template": "ets/scs/volvo.fh_2024/Cabin D Aero (Aero Sleeper).dds",
     "vehicle_id": "volvo.fh_2024",
     "cabin": "Aero Sleeper",
-    "mount": "dlc_volvo_fh_2024"
+    "mount": "dlc_volvo_fh_2024",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_volvo_fh_2024_side_deflectors_8x",
@@ -516,7 +534,8 @@
     "template": "ets/scs/iveco.stralis/Cabin A (Active Space Super).dds",
     "vehicle_id": "iveco.stralis",
     "cabin": "Active Space Super",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_iveco_stralis_cabin_b",
@@ -529,7 +548,8 @@
     "template": "ets/scs/iveco.stralis/Cabin B (Active Super).dds",
     "vehicle_id": "iveco.stralis",
     "cabin": "Active Super",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_iveco_stralis_cabin_c",
@@ -542,7 +562,8 @@
     "template": "ets/scs/iveco.stralis/Cabin C (Active Space).dds",
     "vehicle_id": "iveco.stralis",
     "cabin": "Active Space",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_iveco_hiway_cabin_a",
@@ -555,7 +576,8 @@
     "template": "ets/scs/iveco.hiway/Cabin A (Hi-Way).dds",
     "vehicle_id": "iveco.hiway",
     "cabin": "Hi-Way",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_iveco_sway_cabin_a",
@@ -568,7 +590,8 @@
     "template": "ets/scs/iveco.sway/Cabin A (Active Space).dds",
     "vehicle_id": "iveco.sway",
     "cabin": "Active Space",
-    "mount": "dlc_iveco_sway"
+    "mount": "dlc_iveco_sway",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_iveco_sway_sideskirts",
@@ -594,7 +617,8 @@
     "template": "ets/scs/man.tgx/Cabin A (XXL).dds",
     "vehicle_id": "man.tgx",
     "cabin": "XXL",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_man_tgx_cabin_b",
@@ -607,7 +631,8 @@
     "template": "ets/scs/man.tgx/Cabin B (XLX).dds",
     "vehicle_id": "man.tgx",
     "cabin": "XLX",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_man_tgx_cabin_c",
@@ -620,7 +645,8 @@
     "template": "ets/scs/man.tgx/Cabin C (XL).dds",
     "vehicle_id": "man.tgx",
     "cabin": "XL",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_man_tgx_euro6_cabin_a",
@@ -633,7 +659,8 @@
     "template": "ets/scs/man.tgx_euro6/Cabin A (XXL).dds",
     "vehicle_id": "man.tgx_euro6",
     "cabin": "XXL",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_man_tgx_euro6_cabin_b",
@@ -646,7 +673,8 @@
     "template": "ets/scs/man.tgx_euro6/Cabin B (XLX).dds",
     "vehicle_id": "man.tgx_euro6",
     "cabin": "XLX",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_man_tgx_euro6_cabin_c",
@@ -659,7 +687,8 @@
     "template": "ets/scs/man.tgx_euro6/Cabin C (XL).dds",
     "vehicle_id": "man.tgx_euro6",
     "cabin": "XL",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_man_tgx_euro6_sideskirts_4x",
@@ -737,7 +766,8 @@
     "template": "ets/scs/man.tgx_2020/Cabin A (GX).dds",
     "vehicle_id": "man.tgx_2020",
     "cabin": "GX",
-    "mount": "dlc_man_tgx_2020"
+    "mount": "dlc_man_tgx_2020",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_man_tgx_2020_cabin_b",
@@ -750,7 +780,8 @@
     "template": "ets/scs/man.tgx_2020/Cabin B (GM).dds",
     "vehicle_id": "man.tgx_2020",
     "cabin": "GM",
-    "mount": "dlc_man_tgx_2020"
+    "mount": "dlc_man_tgx_2020",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_man_tgx_2020_cabin_c",
@@ -763,7 +794,8 @@
     "template": "ets/scs/man.tgx_2020/Cabin C (GN).dds",
     "vehicle_id": "man.tgx_2020",
     "cabin": "GN",
-    "mount": "dlc_man_tgx_2020"
+    "mount": "dlc_man_tgx_2020",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_man_tgx_2020_cabin_deflectors_cabin_b",
@@ -802,7 +834,8 @@
     "template": "ets/scs/renault.magnum/Cabin A (Excellence).dds",
     "vehicle_id": "renault.magnum",
     "cabin": "Excellence",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_renault_premium_cabin_a",
@@ -815,7 +848,8 @@
     "template": "ets/scs/renault.premium/Cabin A (High Roof).dds",
     "vehicle_id": "renault.premium",
     "cabin": "High Roof",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_renault_premium_cabin_b",
@@ -828,7 +862,8 @@
     "template": "ets/scs/renault.premium/Cabin B (Normal Roof).dds",
     "vehicle_id": "renault.premium",
     "cabin": "Normal Roof",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_renault_t_cabin_a",
@@ -841,7 +876,8 @@
     "template": "ets/scs/renault.t/Cabin A (High Sleeper).dds",
     "vehicle_id": "renault.t",
     "cabin": "High Sleeper",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_renault_t_cabin_b",
@@ -854,7 +890,8 @@
     "template": "ets/scs/renault.t/Cabin B (Sleeper).dds",
     "vehicle_id": "renault.t",
     "cabin": "Sleeper",
-    "mount": "base"
+    "mount": "base",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_renault_t_sideskirts_4x",
@@ -906,7 +943,8 @@
     "template": "ets/scs/renault.etech_t/Cabin A (Sleeper).dds",
     "vehicle_id": "renault.etech_t",
     "cabin": "Sleeper",
-    "mount": "dlc_renault_etech_t"
+    "mount": "dlc_renault_etech_t",
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "trk_renault_etech_t_sideskirts",
@@ -932,7 +970,7 @@
     "template": "Mercedes-Benz New Actros/Cabin 8x4 (GigaSpace).png",
     "vehicle_id": "mercedes.actros2014",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "h8_scania_r_cab",
@@ -945,7 +983,7 @@
     "template": "ets/scs/scania.r/Cabin 8x4 (Topline).dds",
     "vehicle_id": "scania.r",
     "mount": "base",
-    "scope": "stock 8x4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "h8_scania_r_2016_cab",
@@ -958,7 +996,7 @@
     "template": "ets/scs/scania.r_2016/Cabin 8x4 (High Roof).dds",
     "vehicle_id": "scania.r_2016",
     "mount": "base",
-    "scope": "stock 8x4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "h8_scania_r_2016_skirts",
@@ -984,7 +1022,7 @@
     "template": "ets/scs/scania.streamline/Cabin 8x4 (Topline).dds",
     "vehicle_id": "scania.streamline",
     "mount": "base",
-    "scope": "stock 8x4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "h8_scania_s_2016_cab",
@@ -997,7 +1035,7 @@
     "template": "ets/scs/scania.s_2016/Cabin 8x4 (High Roof).dds",
     "vehicle_id": "scania.s_2016",
     "mount": "base",
-    "scope": "stock 8x4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "h8_scania_s_2016_skirts",
@@ -1023,7 +1061,7 @@
     "template": "DAF NGD/Cabin C (XF).png",
     "vehicle_id": "daf.2021",
     "mount": "dlc_daf_2021",
-    "scope": "8x4 alias refreshed by Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "h8_daf_2021_xg",
@@ -1036,7 +1074,7 @@
     "template": "DAF NGD/Cabin B (XG).png",
     "vehicle_id": "daf.2021",
     "mount": "dlc_daf_2021",
-    "scope": "8x4 alias refreshed by Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "h8_daf_2021_xg_plus",
@@ -1049,7 +1087,7 @@
     "template": "DAF NGD/Cabin A (XG+).png",
     "vehicle_id": "daf.2021",
     "mount": "dlc_daf_2021",
-    "scope": "8x4 alias refreshed by Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_mercedes_actros_megaspace",
@@ -1062,7 +1100,7 @@
     "template": "Mercedes-Benz Actros/Cabin A (MegaSpace).png",
     "vehicle_id": "mercedes.actros",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_mercedes_actros_cabin_l",
@@ -1075,7 +1113,7 @@
     "template": "Mercedes-Benz Actros/Cabin B (High Roof Sleeper).png",
     "vehicle_id": "mercedes.actros",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_mercedes_actros_cabin_l_lw",
@@ -1088,7 +1126,7 @@
     "template": "Mercedes-Benz Actros/Cabin C (Low Roof Sleeper).png",
     "vehicle_id": "mercedes.actros",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_mercedes_actros2014_gigaspace",
@@ -1101,7 +1139,7 @@
     "template": "Mercedes-Benz New Actros/Cabin A (GigaSpace).png",
     "vehicle_id": "mercedes.actros2014",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_mercedes_actros2014_bigspace",
@@ -1114,7 +1152,7 @@
     "template": "Mercedes-Benz New Actros/Cabin B (BigSpace).png",
     "vehicle_id": "mercedes.actros2014",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_mercedes_actros2014_streamspace",
@@ -1127,7 +1165,7 @@
     "template": "Mercedes-Benz New Actros/Cabin C (StreamSpace).png",
     "vehicle_id": "mercedes.actros2014",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_xf_super_s_cab",
@@ -1140,7 +1178,7 @@
     "template": "DAF XF105/Cabin A (Super Space).png",
     "vehicle_id": "daf.xf",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_xf_s_cab_plus",
@@ -1153,7 +1191,7 @@
     "template": "DAF XF105/Cabin B (Space Cab Plus).png",
     "vehicle_id": "daf.xf",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_xf_space_cab",
@@ -1166,7 +1204,7 @@
     "template": "DAF XF105/Cabin C (Space).png",
     "vehicle_id": "daf.xf",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_xf_euro6_superspace",
@@ -1179,7 +1217,7 @@
     "template": "DAF XF/Cabin A (Super Space).png",
     "vehicle_id": "daf.xf_euro6",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_xf_euro6_spacespoiler",
@@ -1192,7 +1230,7 @@
     "template": "DAF XF/Cabin B (Space Aero).png",
     "vehicle_id": "daf.xf_euro6",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_xf_euro6_space",
@@ -1205,7 +1243,7 @@
     "template": "DAF XF/Cabin C (Space).png",
     "vehicle_id": "daf.xf_euro6",
     "mount": "base",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_2021_xg_plus",
@@ -1218,7 +1256,7 @@
     "template": "DAF NGD/Cabin A (XG+).png",
     "vehicle_id": "daf.2021",
     "mount": "dlc_daf_2021",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_2021_xg",
@@ -1231,7 +1269,7 @@
     "template": "DAF NGD/Cabin B (XG).png",
     "vehicle_id": "daf.2021",
     "mount": "dlc_daf_2021",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_2021_xf",
@@ -1244,7 +1282,7 @@
     "template": "DAF NGD/Cabin C (XF).png",
     "vehicle_id": "daf.2021",
     "mount": "dlc_daf_2021",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_2021_sun_visor",
@@ -1309,7 +1347,7 @@
     "template": "DAF XD/Cabin A (Sleeper High).png",
     "vehicle_id": "daf.xd",
     "mount": "dlc_daf_xd",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_xd_sl",
@@ -1322,7 +1360,7 @@
     "template": "DAF XD/Cabin B (Sleeper).png",
     "vehicle_id": "daf.xd",
     "mount": "dlc_daf_xd",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_xd_day",
@@ -1335,7 +1373,7 @@
     "template": "DAF XD/Cabin C (Day Cab).png",
     "vehicle_id": "daf.xd",
     "mount": "dlc_daf_xd",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_xd_mirrors_camera",
@@ -1400,7 +1438,7 @@
     "template": "DAF XF Electric/DAF XF Electric.png",
     "vehicle_id": "daf.xf_electric",
     "mount": "dlc_daf_xf_electric",
-    "scope": "Mercedes-Benz / DAF 0.4"
+    "scope": "Blender-calibrated fleet stripe and side mark, approved version 0.5.3"
   },
   {
     "name": "md_daf_xf_electric_mirrors",
@@ -1475,5 +1513,155 @@
     "scope": "Panel continuity / Aurora / Van Leer 0.5",
     "mount": "dlc_volvo_fh_2024",
     "vehicle_id": "volvo.fh_2024"
+  },
+  {
+    "name": "fleet-solid-navy",
+    "size": [
+      64,
+      64
+    ],
+    "mip_levels": 7,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated painted truck accessories, approved version 0.5.3"
+  },
+  {
+    "name": "fleet-solid-white",
+    "size": [
+      64,
+      64
+    ],
+    "mip_levels": 7,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated painted truck accessories, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated painted truck accessories, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_man_tgx_euro6_s_strip_e4138d_2125",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated painted truck accessories, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_renault_etech_t_filter_20eb85_2115",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated painted truck accessories, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_renault_etech_t_s_panel_8545bf_2115",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated painted truck accessories, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_renault_t_s_panel_4faa01_2115",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated painted truck accessories, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_renault_t_s_panel_b47c83_2356",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated painted truck accessories, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_volvo_fh_2024_s_deflector_c83507_2155",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated painted truck accessories, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_mercedes_actros2014_chassis_b4bf64_2290",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated heavy chassis continuity, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_scania_r_2016_chassis_6920f0_2011",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated heavy chassis continuity, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_scania_s_2016_chassis_0ec1bd_2167",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated heavy chassis continuity, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_volvo_fh16_2012_chassis_9c0108_2155",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated heavy chassis continuity, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_volvo_fh_2021_chassis_a008f9_2155",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated heavy chassis continuity, approved version 0.5.3"
+  },
+  {
+    "name": "fleet_volvo_fh_2024_chassis_659f14_2155",
+    "size": [
+      1024,
+      1024
+    ],
+    "mip_levels": 11,
+    "format": "DXT5 / BC3",
+    "scope": "Blender-calibrated heavy chassis continuity, approved version 0.5.3"
   }
 ]

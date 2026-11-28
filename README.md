@@ -10,7 +10,11 @@ A Georgia Tech Solar Racing inspired personal alumni fleet theme for Euro Truck 
 
 ![Mercedes-Benz and DAF artwork preview](previews/mercedes-daf-preview.png)
 
-**Version 0.5.3 is an installable build for testing.** The three photographed coaches and FH6 Aero XL were checked in Blender 5.3 using the actual packaged DDS files. Final ETS2 material behavior still needs confirmation.
+**Version 0.5.3 is an installable build for testing.** All 77 truck paint definitions now have Blender inspection coverage, including the existing FH6 Aero XL Van Leer check. The three photographed coaches were checked separately. Final ETS2 material behavior still needs confirmation.
+
+## Truck fleet visual refinement
+
+The remaining 76 truck paint definitions across 25 families now use geometry-calibrated stripe heights, side-logo placements, navy painted lower accessories and white painted mirrors/sunshades. Separate DAF door meshes and native accessory variants are included in the inspection assemblies. [Coverage, previews and repeatable checks](docs/TRUCK-FLEET-VISUAL-CHECK.md).
 
 ## FH6 stripe and logo
 
@@ -53,7 +57,7 @@ See [README.txt](README.txt) for complete instructions. Open [FLEET-GUIDE.html](
 ## Package contents
 
 - `artwork/` — editable SVG and PNG decal masters, fleet numbers, rear panel, solar strip, circuit trace and unchanged source team logo.
-- `textures/` — 118 texture sets in SVG, PNG and DDS, including four aligned Van Leer accessory maps and three solid fallback colors.
+- `textures/` — 133 texture sets in SVG, PNG and DDS, including four aligned Van Leer accessory maps and three solid fallback colors.
 - `mods/` — three installable `.scs` archives, compressed as standard ZIP files with their original contents preserved.
 - `previews/` — fleet design board and example texture sheets.
 - `source/` — optional rebuilding utility, dependency list, texture index and validation reports.
