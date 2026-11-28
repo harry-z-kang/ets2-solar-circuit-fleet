@@ -12,11 +12,11 @@ The remaining **76 paint definitions across 25 truck families** have been inspec
 - Removed decorative solar panels that landed above the windscreen on three raised-roof variants; correctly placed roof artwork is retained.
 - Included separate DAF door meshes and corrected native attachment-variant selection, nested pins, empty part lists and string material attributes in the Blender importer. Unavailable transparent decals are omitted instead of appearing as solid gray overlays.
 
-Only the truck module changes. Paint-job identifiers, prices, unlock levels, supported cabins and chassis remain intact. The coach and trailer modules and FH6 Aero XL Van Leer payload are checked against the previous build. The version remains **0.5.3**; this work creates or moves no Git tag.
+Only the truck module changes. Paint-job identifiers, prices, unlock levels, supported cabins and chassis remain intact. The coach and trailer modules and FH6 Aero XL Van Leer payload are checked against the previous build. Release **v0.5.4** promotes this verified update with matching module filenames and metadata. Its new Git tag identifies the release packaging commit; the v0.5.3 tag is preserved.
 
 ## Install
 
-Replace the existing truck module with [gtsr-trucks-v0.5.3.scs](../mods/gtsr-trucks-v0.5.3.scs). Enable one truck module copy. Choose native **painted** accessory options where offered; plastic and chrome retain their native materials.
+Replace the existing truck module with [gtsr-trucks-v0.5.4.scs](../mods/gtsr-trucks-v0.5.4.scs). Enable one truck module copy. Choose native **painted** accessory options where offered; plastic and chrome retain their native materials.
 
 These are representative inspection assemblies rather than saved game profiles. Some optional steps, handles or mirrors may be absent where an unconfigured interior supplies the attachment. Older trucks can have light lower trim that is outside the livery shader. Glazing is opaque and Blender approximates the SCS materials. Native ETS2 appearance has not been tested in this pass.
 
@@ -31,7 +31,7 @@ See the [Blender workflow](BLENDER-VISUAL-CHECK.md) for private model preparatio
 .venv/Scripts/python.exe source/validate_truck_fleet.py --renders work/truck-fleet
 ```
 
-All **2,733 export/preservation checks** and **845 saved-scene checks** passed for the 304 rendered views. Open `work/truck-fleet/index.html` for the complete four-view gallery. The renderer also saves local `.blend` scenes and inspection reports. The [export and preservation results](../source/truck-fleet-validation.json) record the inspected texture hashes and package checks. Original game meshes, extracted textures and scenes stay under ignored `work/`.
+All **2,732 export/preservation checks** and **845 saved-scene checks** passed for the 304 rendered views. Open `work/truck-fleet/index.html` for the complete four-view gallery. The renderer also saves local `.blend` scenes and inspection reports. The [export and preservation results](../source/truck-fleet-validation.json) record the inspected texture hashes and package checks. Original game meshes, extracted textures and scenes stay under ignored `work/`.
 
 ## Authored assets
 

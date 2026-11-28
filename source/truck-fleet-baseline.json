@@ -366,5 +366,50 @@
   "preserved_modules": {
     "gtsr-coaches-v0.5.3.scs": "6d42ce626dabf25b23291a577c92e54f9a123fde74be3d231b495732b881216f",
     "gtsr-trailers-v0.5.3.scs": "58bda83ceb832bc4b512195a561a2706dec1ecd0977a86c5dd1dc83382b15cbb"
+  },
+  "preserved_module_payloads": {
+    "gtsr-coaches-v0.5.3.scs": {
+      "def/vehicle/bus/man.lions_24/paint_job/gtsrsc_a.sii": "878cdbdb609c7bcfa66cbcd97dde94e4387fc6f37858a1e79c0301822825aaa1",
+      "def/vehicle/bus/man.lions_24/paint_job/gtsrsc_b.sii": "0a35b3f2815682371fe6a3dd2f7427109b477b9b55575325c5da77a46f727ce1",
+      "def/vehicle/bus/scania.touring_23/paint_job/gtsrsc_a.sii": "674a301717963d5262885c13333fecd92be58c1bbdbd740147fe3ab23aa463a6",
+      "def/vehicle/bus/scania.touring_23/paint_job/gtsrsc_b.sii": "e5f410d1c25bdd1102a896087ad03dbb0d362148468cc91f58fd992be5a40912",
+      "def/vehicle/bus/volvo.9700_23/paint_job/gtsrsc_a.sii": "2851b5b318ae232ded7598a4d3e48ed5ad1a1979aae9314d359bd48ec11403f2",
+      "gtsr_solar/icon.dds": "e1704ca364642832a411f9efc58940ad4e5eb940dd5128aa83b091f34214ad15",
+      "gtsr_solar/man-lions-coach-121.dds": "097545a4d2837f9b65b8f4a42064a971011c169b6b5c3d9e90f68779f259ac74",
+      "gtsr_solar/man-lions-coach-121.tobj": "ceb1b5f2bff94869d2e6b5e2f75445ab0f2d30e79fdc1f5278ed8549c6d98acc",
+      "gtsr_solar/man-lions-coach-139.dds": "d19a9827ce0b45838bcdb854bf3b8fa1d88dfc1751ef9d47f3aa8346f1a9759c",
+      "gtsr_solar/man-lions-coach-139.tobj": "6e3ed36f16383bbdececc4c03f37a8c0103fbf2e9f5749b9f4be87b360f9c35d",
+      "gtsr_solar/scania-touring-129.dds": "6fc98d8e0ba23f3c4e87bac1376f3eb8a47f9a7e2eafae5bf2ef2c8a820e8b2a",
+      "gtsr_solar/scania-touring-129.tobj": "812066a02c8ec529d77462cd958b140a0737160d4dbda68ab30ad64b0aded7cc",
+      "gtsr_solar/scania-touring-137.dds": "a09a7a7227bc3c35c9b3383ff1972f1daaf0ce0cd9ecb063e47d7260a6ff5697",
+      "gtsr_solar/scania-touring-137.tobj": "7c687bfd94086e2d26ae4bee36d100c51ae5a14632fce63c6194ede64a59e615",
+      "gtsr_solar/volvo-9700-dd.dds": "5227823bf8a6d04be556d02bcef78238a6abcd22abdddaff2df668bfe2ab27b6",
+      "gtsr_solar/volvo-9700-dd.tobj": "c83d309182d389fa5312419775040006f9445d82940e49d769812582bc051c3c",
+      "Image.jpg": "529179a5b01a292026c44f55bf1b0ad3f498212d7af378dbf2d32719cfcb64bd",
+      "material/ui/accessory/gtsrsc_icon.mat": "8b5382a1965b29b77caa8ba037accb4a533cfed705b133ed1f298d1fd6213757",
+      "material/ui/accessory/gtsrsc_icon.tobj": "8baf1c572ac3368b88127345640d15a163c56264f98a58e9f350df672bdaa36a"
+    },
+    "gtsr-trailers-v0.5.3.scs": {
+      "def/vehicle/trailer_owned/scs.box/paint_job/accessory/gtsrsc.sii": "db5af60a959184f4523f87f2c14724ebd608301ccd6e6d1b0a747906ad5168f6",
+      "def/vehicle/trailer_owned/scs.box/paint_job/gtsrsc.sii": "48d56a010a9149b1e64fb3935efdc0323a9cafc937dc9888c75bbf3da81e200a",
+      "gtsr_solar/icon.dds": "e1704ca364642832a411f9efc58940ad4e5eb940dd5128aa83b091f34214ad15",
+      "gtsr_solar/scs-box-curtainsider-b-double.dds": "bd92609c91bd8a1b649c267dd0ae5c9b7e2481157cdd48c8604ef0d680cf8eaa",
+      "gtsr_solar/scs-box-curtainsider-b-double.tobj": "c9206ce37ff56b3789d25f31e71c3e8d932e08889219fa151d8b30b18dce2fb4",
+      "gtsr_solar/scs-box-curtainsider-double.dds": "15d5edb4364353dc69c690057e882509aad5934cbf9a8a1976b101c120c11557",
+      "gtsr_solar/scs-box-curtainsider-double.tobj": "0c56c3acf4b2660346a3e5be9dfca0932b6f271d3b8bdbe73a1a35abc4579d99",
+      "gtsr_solar/scs-box-curtainsider-long.dds": "b46b6f1efb27fba945775aaef5553b3ae8fb80058436871d7beae1b6904ad818",
+      "gtsr_solar/scs-box-curtainsider-long.tobj": "d2fd321df1fc26c16463d85dd107c2f6bad78b45626357fb1967eba1cd46449d",
+      "gtsr_solar/scs-box-dry-freighter-b-double.dds": "ffbe553ff45a4a20b9cb02fef80c311f4194f0f7721e017b531e1635c129daf0",
+      "gtsr_solar/scs-box-dry-freighter-b-double.tobj": "5c072a467d096125bfae858ef1a045115d45085ca1064cc73ab652f36f6d16c9",
+      "gtsr_solar/scs-box-dry-freighter-double.dds": "dcc010a386258b6a560c9206862f1fdf530802e275d20b8e6c81a50d7e50fdb8",
+      "gtsr_solar/scs-box-dry-freighter-double.tobj": "a2f5b843745fe2a87295943caf795df0f538cb6e6848c94218844567f6ab9092",
+      "gtsr_solar/scs-box-dry-freighter-long.dds": "9274eea1d9196359cd3024628ced64713d667a15870a1613c1dab9f4cd16b95e",
+      "gtsr_solar/scs-box-dry-freighter-long.tobj": "c6bde386aa07628bb2671aa3e249170abe7f3d42fd9362ab5d5e77fe11cab620",
+      "gtsr_solar/solid-navy.dds": "ae7ef38308bbbac614da343f22909575d1c32fbdb37af257c094a953112822d4",
+      "gtsr_solar/solid-navy.tobj": "a529ee80ea8006e2b5f08656c156e11cdfbf602f939f077e6e0d7d93bbed67d4",
+      "Image.jpg": "e9f933e017c2923ea5e7ca60043ded94e038d86ef43e3c4db0c2472e83269b5a",
+      "material/ui/accessory/gtsrsc_icon.mat": "8b5382a1965b29b77caa8ba037accb4a533cfed705b133ed1f298d1fd6213757",
+      "material/ui/accessory/gtsrsc_icon.tobj": "8baf1c572ac3368b88127345640d15a163c56264f98a58e9f350df672bdaa36a"
+    }
   }
 }

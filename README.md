@@ -10,7 +10,11 @@ A Georgia Tech Solar Racing inspired personal alumni fleet theme for Euro Truck 
 
 ![Mercedes-Benz and DAF artwork preview](previews/mercedes-daf-preview.png)
 
-**Version 0.5.3 is an installable build for testing.** All 77 truck paint definitions now have Blender inspection coverage, including the existing FH6 Aero XL Van Leer check. The three photographed coaches were checked separately. Final ETS2 material behavior still needs confirmation.
+**Version 0.5.4 packages the Blender-verified truck fleet update.** All 77 truck paint definitions now have Blender inspection coverage, including the existing FH6 Aero XL Van Leer check. The three photographed coaches were checked separately. Final ETS2 material behavior still needs confirmation.
+
+## Release v0.5.4
+
+This release promotes the verified fleet update without changing any livery textures or gameplay definitions. All three module filenames and Mod Manager versions are 0.5.4. All 450 release-promotion checks passed. [Release payload verification](source/release-validation.json).
 
 ## Truck fleet visual refinement
 
@@ -40,15 +44,15 @@ The repeatable [Blender workflow](docs/BLENDER-VISUAL-CHECK.md) builds local sce
 
 | Module | Vehicles and layouts | Limits |
 | --- | --- | --- |
-| [25-family truck fleet](mods/gtsr-trucks-v0.5.3.scs) | 77 paint definitions, including 19 new Mercedes/DAF options and all previous stock 8×4 options | [Mercedes/DAF coverage](docs/MERCEDES-DAF-LIVERIES.md); [8×4 coverage](docs/8X4-LIVERIES.md); matching truck DLC required |
-| [SCS box trailers](mods/gtsr-trailers-v0.5.3.scs) | Owned curtainsider and dry-freighter maps in Long, Double and B-Double layouts; related bodies assigned the matching dry atlas | Related insulated, refrigerated, side-door and moving-floor variants need individual visual checks |
-| [SCS coaches](mods/gtsr-coaches-v0.5.3.scs) | MAN Lion's Coach 13.9 m / 12.1 m; Scania Touring HD 13.7 m / 12.9 m; Volvo 9700 DD | Requires SCS Coaches DLC; third-party coaches are not mapped |
+| [25-family truck fleet](mods/gtsr-trucks-v0.5.4.scs) | 77 paint definitions, including 19 new Mercedes/DAF options and all previous stock 8×4 options | [Mercedes/DAF coverage](docs/MERCEDES-DAF-LIVERIES.md); [8×4 coverage](docs/8X4-LIVERIES.md); matching truck DLC required |
+| [SCS box trailers](mods/gtsr-trailers-v0.5.4.scs) | Owned curtainsider and dry-freighter maps in Long, Double and B-Double layouts; related bodies assigned the matching dry atlas | Related insulated, refrigerated, side-door and moving-floor variants need individual visual checks |
+| [SCS coaches](mods/gtsr-coaches-v0.5.4.scs) | MAN Lion's Coach 13.9 m / 12.1 m; Scania Touring HD 13.7 m / 12.9 m; Volvo 9700 DD | Requires SCS Coaches DLC; third-party coaches are not mapped |
 
 ## Install
 
 1. Download or clone this repository. For an individual module on GitHub, open its file and use **Download raw file**.
 2. Copy the desired `.scs` files from `mods/` into your active ETS2 user-data `mod` folder. On Windows this is usually `Documents\Euro Truck Simulator 2\mod`; OneDrive redirection or a custom `-homedir` can change the location.
-3. Activate the modules in ETS2 Mod Manager. All three can be enabled together. When upgrading, remove/deactivate older truck and coach modules and enable only truck v0.5.3 and coach v0.5.3.
+3. Activate the modules in ETS2 Mod Manager. All three can be enabled together. When upgrading, remove/deactivate older truck and coach modules and enable only truck v0.5.4 and coach v0.5.4.
 4. On the FH6 Aero Globetrotter XL choose **Solar Circuit - Van Leer**. Other matching vehicles retain **Solar Circuit - Alumni Support** or **Solar Circuit - Heavy Support 8x4**. Switch an Aero XL off its retired Heavy selection before upgrading, or choose Van Leer afterward. Price: EUR 1,000; unlock level: 0.
 5. Check both sides, front, rear, roof, seams and painted accessories before applying across your fleet. Use your usual profile backup when testing mods.
 
@@ -96,7 +100,7 @@ The utility writes updated PNG/DDS files and modules under `rebuilt/`, which Git
 
 ## Validation status
 
-Version 0.5.3: **379/379 checks** and **15 saved-scene checks** passed. Five Blender views and 342 gold-stripe samples reviewed; all opaque logo pixels remain on the painted cab. All 117 unrelated texture sets, accessory assignments and coach/trailer gameplay payloads are preserved. All three module filenames and Mod Manager versions use v0.5.3. See the [logo report](source/fh6-logo-validation.json), [scene report](source/fh6-logo-blender-validation.json) and [module version checks](source/module-version-validation.json).
+Earlier v0.5.3 FH6-only refinement: **379/379 checks** and **15 saved-scene checks** passed. Five Blender views and 342 gold-stripe samples reviewed; all opaque logo pixels remain on the painted cab. All 117 unrelated texture sets, accessory assignments and coach/trailer gameplay payloads are preserved. The current module filenames and Mod Manager versions use v0.5.4. See the [logo report](source/fh6-logo-validation.json), [scene report](source/fh6-logo-blender-validation.json) and [module version checks](source/module-version-validation.json).
 
 Earlier 0.5.3 refinement: **1479/1479 checks** and **25 saved-scene checks** passed. Ten Blender views reviewed against three native v0.5.2 captures. All 117 unrelated texture sets, Scania side logo pixels and trailer contents were preserved. See the [painted front report](source/accessory-fix-validation.json) and [scene report](source/accessory-fix-blender-validation.json).
 

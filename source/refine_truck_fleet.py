@@ -16,6 +16,8 @@ from build_panel_refinement import package
 from rebuild import encode_dds
 
 ROOT=Path(__file__).resolve().parent.parent
+RELEASE=json.loads((ROOT/'source/release.json').read_text())
+VERSION=RELEASE['version']
 NAVY=(5,30,57);GOLD=(179,144,81);WHITE=(255,255,255)
 UPPER={'mirror','s_mirror','f_mirror','sunshld','sunshield'}
 LOWER={'f_bumper','r_bumper','f_fender','r_fender','fender','f_inlay','f_intake','doorstep','sideskirt','sideskirts','s_skirt','b_grill','b_bumper','f_bump_c','f_bump_b','f_bump_s','f_lamp','f_headl','headlight','f_fender_chs','f_fendr_chs','f_fender_cab','f_inlay_chs','f_inlay_cab','f_light_chs','f_light_bmp','f_intake_chs','f_intk_b_chs','cab_doorstep','r_fendr_top'}
@@ -267,7 +269,7 @@ def main():
         dump(ROOT/'source/truck-fleet-accessories.json',overrides)
         dump(ROOT/'source/blender-fleet-vehicles.json',cfg)
         for name,color in [('fleet-solid-white',WHITE),('fleet-solid-navy',NAVY)]:export(name,Image.new('RGB',(64,64),color))
-        module=ROOT/'mods/gtsr-trucks-v0.5.3.scs';replacement={}
+        module=ROOT/'mods'/RELEASE['modules']['trucks'];replacement={}
         with zipfile.ZipFile(module) as z:
             for member in z.namelist():
                 name=Path(member).stem
@@ -280,6 +282,6 @@ def main():
         for name in ['fleet-solid-white','fleet-solid-navy']+list(aux):
             additions['gtsr_solar/'+name+'.dds']=(ROOT/'textures'/f'{name}.dds').read_bytes()
             additions['gtsr_solar/'+name+'.tobj']=tobj('gtsr_solar/'+name+'.dds')
-        package(module,module,replacement,additions,set(),'0.5.3','Solar Circuit trucks 0.5.3: Blender-calibrated fleet panel stripes and side marks. Use painted accessory options. FH6 Aero XL Van Leer retained. Blender uses approximate SCS materials; native ETS2 confirmation remains useful.\n')
+        package(module,module,replacement,additions,set(),VERSION,f'Solar Circuit trucks {VERSION}: Blender-calibrated fleet panel stripes and side marks. Use painted accessory options. FH6 Aero XL Van Leer retained. Blender uses approximate SCS materials; native ETS2 confirmation remains useful.\n')
 
 if __name__=='__main__':main()

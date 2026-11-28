@@ -1,5 +1,5 @@
 {
-  "version": "0.5.3",
+  "version": "0.5.4",
   "baseline_commit": "a88fb86ab10ab4f8038146c9494995d60fe328b0",
   "paint_definitions_checked": 76,
   "families": 25,
@@ -7,8 +7,8 @@
   "accessory_maps": 15,
   "blender_views": 304,
   "game_runtime_tested": false,
-  "checks_passed": 2733,
-  "checks_total": 2733,
+  "checks_passed": 2732,
+  "checks_total": 2732,
   "failures": [],
   "checks": [
     {
@@ -28,7 +28,7 @@
       "passed": true
     },
     {
-      "check": "Mod Manager version remains 0.5.3",
+      "check": "Mod Manager version 0.5.4",
       "passed": true
     },
     {
@@ -664,10 +664,6 @@
       "passed": true
     },
     {
-      "check": "Preserved manifest.sii",
-      "passed": true
-    },
-    {
       "check": "Preserved Image.jpg",
       "passed": true
     },
@@ -952,79 +948,7 @@
       "passed": true
     },
     {
-      "check": "Only authored additions gtsr_solar/fleet_renault_etech_t_s_panel_8545bf_2115.tobj",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_volvo_fh16_2012_chassis_9c0108_2155.dds",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_man_tgx_euro6_s_strip_e4138d_2125.tobj",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions base/def/vehicle/truck/man.tgx/paint_job/accessory/gtsrsc_1.sii",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_renault_t_s_panel_b47c83_2356.dds",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions base/def/vehicle/truck/man.tgx/paint_job/accessory/gtsrsc_2.sii",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions base/def/vehicle/truck/iveco.stralis/paint_job/accessory/gtsrsc_2.sii",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_renault_etech_t_filter_20eb85_2115.tobj",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_scania_s_2016_chassis_0ec1bd_2167.dds",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_mercedes_actros2014_chassis_b4bf64_2290.tobj",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2024_s_deflector_c83507_2155.tobj",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2024_chassis_659f14_2155.dds",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_scania_s_2016_chassis_0ec1bd_2167.tobj",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_man_tgx_euro6_s_strip_e4138d_2125.dds",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet-solid-white.tobj",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_man_tgx_euro6_f_wnd_frame_b86562_2125.dds",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2021_chassis_a008f9_2155.tobj",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_renault_t_s_panel_b47c83_2356.tobj",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2024_s_deflector_c83507_2155.dds",
+      "check": "Only authored additions gtsr_solar/fleet_man_tgx_euro6_f_wnd_frame_b86562_2125.tobj",
       "passed": true
     },
     {
@@ -1032,31 +956,31 @@
       "passed": true
     },
     {
-      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2021_chassis_a008f9_2155.dds",
+      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2021_chassis_a008f9_2155.tobj",
       "passed": true
     },
     {
-      "check": "Only authored additions gtsr_solar/fleet_renault_t_s_panel_4faa01_2115.tobj",
+      "check": "Only authored additions base/def/vehicle/truck/iveco.stralis/paint_job/accessory/gtsrsc_0.sii",
       "passed": true
     },
     {
-      "check": "Only authored additions base/def/vehicle/truck/scania.r/paint_job/accessory/gtsrh8_0.sii",
+      "check": "Only authored additions base/def/vehicle/truck/man.tgx/paint_job/accessory/gtsrsc_1.sii",
       "passed": true
     },
     {
-      "check": "Only authored additions gtsr_solar/fleet-solid-navy.dds",
+      "check": "Only authored additions base/def/vehicle/truck/renault.premium/paint_job/accessory/gtsrsc_0.sii",
       "passed": true
     },
     {
-      "check": "Only authored additions gtsr_solar/fleet_scania_r_2016_chassis_6920f0_2011.dds",
+      "check": "Only authored additions gtsr_solar/fleet_man_tgx_euro6_f_wnd_frame_b86562_2125.dds",
       "passed": true
     },
     {
-      "check": "Only authored additions gtsr_solar/fleet_volvo_fh16_2012_chassis_9c0108_2155.tobj",
+      "check": "Only authored additions gtsr_solar/fleet_scania_s_2016_chassis_0ec1bd_2167.tobj",
       "passed": true
     },
     {
-      "check": "Only authored additions base/def/vehicle/truck/renault.premium/paint_job/accessory/gtsrsc_1.sii",
+      "check": "Only authored additions gtsr_solar/fleet_renault_etech_t_s_panel_8545bf_2115.tobj",
       "passed": true
     },
     {
@@ -1064,7 +988,51 @@
       "passed": true
     },
     {
-      "check": "Only authored additions gtsr_solar/fleet-solid-white.dds",
+      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2021_chassis_a008f9_2155.dds",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions base/def/vehicle/truck/iveco.hiway/paint_job/accessory/gtsrsc_0.sii",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet-solid-white.tobj",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions base/def/vehicle/truck/iveco.stralis/paint_job/accessory/gtsrsc_1.sii",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions base/def/vehicle/truck/scania.r/paint_job/accessory/gtsrh8_0.sii",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_man_tgx_euro6_s_strip_e4138d_2125.tobj",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_mercedes_actros2014_chassis_b4bf64_2290.tobj",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet-solid-navy.dds",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_man_tgx_euro6_s_strip_e4138d_2125.dds",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions base/def/vehicle/truck/renault.magnum/paint_job/accessory/gtsrsc_0.sii",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_renault_etech_t_filter_20eb85_2115.dds",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2024_chassis_659f14_2155.tobj",
       "passed": true
     },
     {
@@ -1072,11 +1040,59 @@
       "passed": true
     },
     {
+      "check": "Only authored additions gtsr_solar/fleet_volvo_fh16_2012_chassis_9c0108_2155.tobj",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_mercedes_actros2014_chassis_b4bf64_2290.dds",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_volvo_fh16_2012_chassis_9c0108_2155.dds",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_renault_etech_t_filter_20eb85_2115.tobj",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_renault_t_s_panel_4faa01_2115.tobj",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_scania_r_2016_chassis_6920f0_2011.dds",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2024_s_deflector_c83507_2155.tobj",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions base/def/vehicle/truck/renault.premium/paint_job/accessory/gtsrsc_1.sii",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions base/def/vehicle/truck/iveco.stralis/paint_job/accessory/gtsrsc_2.sii",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_scania_s_2016_chassis_0ec1bd_2167.dds",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2024_chassis_659f14_2155.dds",
+      "passed": true
+    },
+    {
+      "check": "Only authored additions gtsr_solar/fleet-solid-white.dds",
+      "passed": true
+    },
+    {
       "check": "Only authored additions gtsr_solar/fleet_renault_etech_t_s_panel_8545bf_2115.dds",
       "passed": true
     },
     {
-      "check": "Only authored additions gtsr_solar/fleet_man_tgx_euro6_f_wnd_frame_b86562_2125.tobj",
+      "check": "Only authored additions base/def/vehicle/truck/man.tgx/paint_job/accessory/gtsrsc_2.sii",
       "passed": true
     },
     {
@@ -1088,739 +1104,15 @@
       "passed": true
     },
     {
-      "check": "Only authored additions base/def/vehicle/truck/renault.magnum/paint_job/accessory/gtsrsc_0.sii",
+      "check": "Only authored additions gtsr_solar/fleet_renault_t_s_panel_b47c83_2356.tobj",
       "passed": true
     },
     {
-      "check": "Only authored additions base/def/vehicle/truck/renault.premium/paint_job/accessory/gtsrsc_0.sii",
+      "check": "Only authored additions gtsr_solar/fleet_renault_t_s_panel_b47c83_2356.dds",
       "passed": true
     },
     {
-      "check": "Only authored additions base/def/vehicle/truck/iveco.stralis/paint_job/accessory/gtsrsc_1.sii",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2024_chassis_659f14_2155.tobj",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_mercedes_actros2014_chassis_b4bf64_2290.dds",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions base/def/vehicle/truck/iveco.stralis/paint_job/accessory/gtsrsc_0.sii",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions gtsr_solar/fleet_renault_etech_t_filter_20eb85_2115.dds",
-      "passed": true
-    },
-    {
-      "check": "Only authored additions base/def/vehicle/truck/iveco.hiway/paint_job/accessory/gtsrsc_0.sii",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_xf_euro6_spacespoiler",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_xf_euro6_spacespoiler",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_xf_euro6_spacespoiler",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_xf_euro6_spacespoiler",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh_2024_cabin_d",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh_2024_cabin_d",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh_2024_cabin_d",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh_2024_cabin_d",
-      "passed": true
-    },
-    {
-      "check": "Export packaged scania-s-normal-roof",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions scania-s-normal-roof",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain scania-s-normal-roof",
-      "passed": true
-    },
-    {
-      "check": "Authored base scania-s-normal-roof",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_man_tgx_euro6_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_man_tgx_euro6_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_man_tgx_euro6_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_man_tgx_euro6_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_2021_xf",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_2021_xf",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_2021_xf",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_2021_xf",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_mercedes_actros2014_bigspace",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_mercedes_actros2014_bigspace",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_mercedes_actros2014_bigspace",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_mercedes_actros2014_bigspace",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_xf_s_cab_plus",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_xf_s_cab_plus",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_xf_s_cab_plus",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_xf_s_cab_plus",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_xf_electric_slh",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_xf_electric_slh",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_xf_electric_slh",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_xf_electric_slh",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh16_2012_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh16_2012_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh16_2012_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh16_2012_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh_2024_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh_2024_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh_2024_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh_2024_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_man_tgx_2020_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_man_tgx_2020_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_man_tgx_2020_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_man_tgx_2020_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet_scania_s_2016_chassis_0ec1bd_2167",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet_scania_s_2016_chassis_0ec1bd_2167",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet_scania_s_2016_chassis_0ec1bd_2167",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet_scania_s_2016_chassis_0ec1bd_2167",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh16_2012_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh16_2012_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh16_2012_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh16_2012_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_renault_premium_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_renault_premium_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_renault_premium_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_renault_premium_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_man_tgx_euro6_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_man_tgx_euro6_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_man_tgx_euro6_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_man_tgx_euro6_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet_renault_etech_t_filter_20eb85_2115",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet_renault_etech_t_filter_20eb85_2115",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet_renault_etech_t_filter_20eb85_2115",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet_renault_etech_t_filter_20eb85_2115",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh_2021_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh_2021_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh_2021_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh_2021_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_xd_day",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_xd_day",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_xd_day",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_xd_day",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_man_tgx_euro6_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_man_tgx_euro6_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_man_tgx_euro6_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_man_tgx_euro6_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh_2021_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh_2021_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh_2021_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh_2021_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_man_tgx_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_man_tgx_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_man_tgx_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_man_tgx_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh16_2012_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh16_2012_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh16_2012_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh16_2012_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Export packaged scania-s-high-roof",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions scania-s-high-roof",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain scania-s-high-roof",
-      "passed": true
-    },
-    {
-      "check": "Authored base scania-s-high-roof",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_xd_slh",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_xd_slh",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_xd_slh",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_xd_slh",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet_mercedes_actros2014_chassis_b4bf64_2290",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet_mercedes_actros2014_chassis_b4bf64_2290",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet_mercedes_actros2014_chassis_b4bf64_2290",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet_mercedes_actros2014_chassis_b4bf64_2290",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet_volvo_fh16_2012_chassis_9c0108_2155",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet_volvo_fh16_2012_chassis_9c0108_2155",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet_volvo_fh16_2012_chassis_9c0108_2155",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet_volvo_fh16_2012_chassis_9c0108_2155",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_iveco_hiway_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_iveco_hiway_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_iveco_hiway_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_iveco_hiway_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet_scania_r_2016_chassis_6920f0_2011",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet_scania_r_2016_chassis_6920f0_2011",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet_scania_r_2016_chassis_6920f0_2011",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet_scania_r_2016_chassis_6920f0_2011",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_man_tgx_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_man_tgx_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_man_tgx_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_man_tgx_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet_volvo_fh_2024_chassis_659f14_2155",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet_volvo_fh_2024_chassis_659f14_2155",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet_volvo_fh_2024_chassis_659f14_2155",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet_volvo_fh_2024_chassis_659f14_2155",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_man_tgx_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_man_tgx_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_man_tgx_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_man_tgx_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Export packaged h8_mercedes_actros2014_cab",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions h8_mercedes_actros2014_cab",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain h8_mercedes_actros2014_cab",
-      "passed": true
-    },
-    {
-      "check": "Authored base h8_mercedes_actros2014_cab",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_2021_xg",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_2021_xg",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_2021_xg",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_2021_xg",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh_2024_cabin_a_aero",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh_2024_cabin_a_aero",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh_2024_cabin_a_aero",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh_2024_cabin_a_aero",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh_2024_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh_2024_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh_2024_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh_2024_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_man_tgx_2020_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_man_tgx_2020_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_man_tgx_2020_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_man_tgx_2020_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged h8_scania_r_2016_cab",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions h8_scania_r_2016_cab",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain h8_scania_r_2016_cab",
-      "passed": true
-    },
-    {
-      "check": "Authored base h8_scania_r_2016_cab",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet_volvo_fh_2021_chassis_a008f9_2155",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet_volvo_fh_2021_chassis_a008f9_2155",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet_volvo_fh_2021_chassis_a008f9_2155",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet_volvo_fh_2021_chassis_a008f9_2155",
-      "passed": true
-    },
-    {
-      "check": "Export packaged h8_scania_s_2016_cab",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions h8_scania_s_2016_cab",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain h8_scania_s_2016_cab",
-      "passed": true
-    },
-    {
-      "check": "Authored base h8_scania_s_2016_cab",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_xf_euro6_space",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_xf_euro6_space",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_xf_euro6_space",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_xf_euro6_space",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh16_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh16_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh16_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh16_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh_2024_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh_2024_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh_2024_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh_2024_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_renault_premium_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_renault_premium_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_renault_premium_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_renault_premium_cabin_b",
+      "check": "Only authored additions gtsr_solar/fleet_volvo_fh_2024_s_deflector_c83507_2155.dds",
       "passed": true
     },
     {
@@ -1840,67 +1132,339 @@
       "passed": true
     },
     {
-      "check": "Export packaged fleet_renault_t_s_panel_b47c83_2356",
+      "check": "Export packaged trk_volvo_fh_2024_cabin_b",
       "passed": true
     },
     {
-      "check": "DDS dimensions fleet_renault_t_s_panel_b47c83_2356",
+      "check": "DDS dimensions trk_volvo_fh_2024_cabin_b",
       "passed": true
     },
     {
-      "check": "DDS mip chain fleet_renault_t_s_panel_b47c83_2356",
+      "check": "DDS mip chain trk_volvo_fh_2024_cabin_b",
       "passed": true
     },
     {
-      "check": "Authored base fleet_renault_t_s_panel_b47c83_2356",
+      "check": "Authored base trk_volvo_fh_2024_cabin_b",
       "passed": true
     },
     {
-      "check": "Export packaged trk_volvo_fh16_cabin_a",
+      "check": "Export packaged trk_man_tgx_euro6_cabin_c",
       "passed": true
     },
     {
-      "check": "DDS dimensions trk_volvo_fh16_cabin_a",
+      "check": "DDS dimensions trk_man_tgx_euro6_cabin_c",
       "passed": true
     },
     {
-      "check": "DDS mip chain trk_volvo_fh16_cabin_a",
+      "check": "DDS mip chain trk_man_tgx_euro6_cabin_c",
       "passed": true
     },
     {
-      "check": "Authored base trk_volvo_fh16_cabin_a",
+      "check": "Authored base trk_man_tgx_euro6_cabin_c",
       "passed": true
     },
     {
-      "check": "Export packaged trk_iveco_stralis_cabin_c",
+      "check": "Export packaged fleet_scania_s_2016_chassis_0ec1bd_2167",
       "passed": true
     },
     {
-      "check": "DDS dimensions trk_iveco_stralis_cabin_c",
+      "check": "DDS dimensions fleet_scania_s_2016_chassis_0ec1bd_2167",
       "passed": true
     },
     {
-      "check": "DDS mip chain trk_iveco_stralis_cabin_c",
+      "check": "DDS mip chain fleet_scania_s_2016_chassis_0ec1bd_2167",
       "passed": true
     },
     {
-      "check": "Authored base trk_iveco_stralis_cabin_c",
+      "check": "Authored base fleet_scania_s_2016_chassis_0ec1bd_2167",
       "passed": true
     },
     {
-      "check": "Export packaged md_daf_2021_xg_plus",
+      "check": "Export packaged h8_scania_streamline_cab",
       "passed": true
     },
     {
-      "check": "DDS dimensions md_daf_2021_xg_plus",
+      "check": "DDS dimensions h8_scania_streamline_cab",
       "passed": true
     },
     {
-      "check": "DDS mip chain md_daf_2021_xg_plus",
+      "check": "DDS mip chain h8_scania_streamline_cab",
       "passed": true
     },
     {
-      "check": "Authored base md_daf_2021_xg_plus",
+      "check": "Authored base h8_scania_streamline_cab",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet_volvo_fh_2024_chassis_659f14_2155",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet_volvo_fh_2024_chassis_659f14_2155",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet_volvo_fh_2024_chassis_659f14_2155",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet_volvo_fh_2024_chassis_659f14_2155",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_xf_euro6_spacespoiler",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_xf_euro6_spacespoiler",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_xf_euro6_spacespoiler",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_xf_euro6_spacespoiler",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_xd_day",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_xd_day",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_xd_day",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_xd_day",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh_2024_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh_2024_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh_2024_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh_2024_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Export packaged h8_scania_r_2016_cab",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions h8_scania_r_2016_cab",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain h8_scania_r_2016_cab",
+      "passed": true
+    },
+    {
+      "check": "Authored base h8_scania_r_2016_cab",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_xf_euro6_superspace",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_xf_euro6_superspace",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_xf_euro6_superspace",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_xf_euro6_superspace",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_xd_slh",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_xd_slh",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_xd_slh",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_xd_slh",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh16_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh16_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh16_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh16_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet_renault_t_s_panel_4faa01_2115",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet_renault_t_s_panel_4faa01_2115",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet_renault_t_s_panel_4faa01_2115",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet_renault_t_s_panel_4faa01_2115",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet-solid-navy",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet-solid-navy",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet-solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet-solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_iveco_hiway_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_iveco_hiway_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_iveco_hiway_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_iveco_hiway_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_man_tgx_2020_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_man_tgx_2020_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_man_tgx_2020_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_man_tgx_2020_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_2021_xg",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_2021_xg",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_2021_xg",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_2021_xg",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet_volvo_fh_2021_chassis_a008f9_2155",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet_volvo_fh_2021_chassis_a008f9_2155",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet_volvo_fh_2021_chassis_a008f9_2155",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet_volvo_fh_2021_chassis_a008f9_2155",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_2021_xf",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_2021_xf",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_2021_xf",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_2021_xf",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_iveco_sway_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_iveco_sway_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_iveco_sway_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_iveco_sway_cabin_a",
       "passed": true
     },
     {
@@ -1936,67 +1500,19 @@
       "passed": true
     },
     {
-      "check": "Export packaged md_mercedes_actros2014_streamspace",
+      "check": "Export packaged fleet_renault_etech_t_filter_20eb85_2115",
       "passed": true
     },
     {
-      "check": "DDS dimensions md_mercedes_actros2014_streamspace",
+      "check": "DDS dimensions fleet_renault_etech_t_filter_20eb85_2115",
       "passed": true
     },
     {
-      "check": "DDS mip chain md_mercedes_actros2014_streamspace",
+      "check": "DDS mip chain fleet_renault_etech_t_filter_20eb85_2115",
       "passed": true
     },
     {
-      "check": "Authored base md_mercedes_actros2014_streamspace",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet_renault_t_s_panel_4faa01_2115",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet_renault_t_s_panel_4faa01_2115",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet_renault_t_s_panel_4faa01_2115",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet_renault_t_s_panel_4faa01_2115",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_iveco_stralis_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_iveco_stralis_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_iveco_stralis_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_iveco_stralis_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet_man_tgx_euro6_s_strip_e4138d_2125",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet_man_tgx_euro6_s_strip_e4138d_2125",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet_man_tgx_euro6_s_strip_e4138d_2125",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "check": "Authored base fleet_renault_etech_t_filter_20eb85_2115",
       "passed": true
     },
     {
@@ -2016,38 +1532,6 @@
       "passed": true
     },
     {
-      "check": "Export packaged trk_iveco_sway_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_iveco_sway_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_iveco_sway_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_iveco_sway_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged h8_daf_2021_xf",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions h8_daf_2021_xf",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain h8_daf_2021_xf",
-      "passed": true
-    },
-    {
-      "check": "Authored base h8_daf_2021_xf",
-      "passed": true
-    },
-    {
       "check": "Export packaged h8_scania_r_cab",
       "passed": true
     },
@@ -2061,102 +1545,6 @@
     },
     {
       "check": "Authored base h8_scania_r_cab",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_xf_super_s_cab",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_xf_super_s_cab",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_xf_super_s_cab",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_xf_super_s_cab",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh16_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh16_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh16_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh16_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_xd_sl",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_xd_sl",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_xd_sl",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_xd_sl",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_renault_t_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_renault_t_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_renault_t_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_renault_t_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_renault_etech_t_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_renault_etech_t_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_renault_etech_t_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_renault_etech_t_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet-solid-white",
       "passed": true
     },
     {
@@ -2176,211 +1564,67 @@
       "passed": true
     },
     {
-      "check": "Export packaged trk_renault_magnum_cabin_a",
+      "check": "Export packaged trk_renault_etech_t_cabin_a",
       "passed": true
     },
     {
-      "check": "DDS dimensions trk_renault_magnum_cabin_a",
+      "check": "DDS dimensions trk_renault_etech_t_cabin_a",
       "passed": true
     },
     {
-      "check": "DDS mip chain trk_renault_magnum_cabin_a",
+      "check": "DDS mip chain trk_renault_etech_t_cabin_a",
       "passed": true
     },
     {
-      "check": "Authored base trk_renault_magnum_cabin_a",
+      "check": "Authored base trk_renault_etech_t_cabin_a",
       "passed": true
     },
     {
-      "check": "Export packaged h8_scania_streamline_cab",
+      "check": "Export packaged trk_volvo_fh_2021_cabin_a",
       "passed": true
     },
     {
-      "check": "DDS dimensions h8_scania_streamline_cab",
+      "check": "DDS dimensions trk_volvo_fh_2021_cabin_a",
       "passed": true
     },
     {
-      "check": "DDS mip chain h8_scania_streamline_cab",
+      "check": "DDS mip chain trk_volvo_fh_2021_cabin_a",
       "passed": true
     },
     {
-      "check": "Authored base h8_scania_streamline_cab",
+      "check": "Authored base trk_volvo_fh_2021_cabin_a",
       "passed": true
     },
     {
-      "check": "Export packaged trk_man_tgx_2020_cabin_c",
+      "check": "Export packaged trk_volvo_fh_2024_cabin_d",
       "passed": true
     },
     {
-      "check": "DDS dimensions trk_man_tgx_2020_cabin_c",
+      "check": "DDS dimensions trk_volvo_fh_2024_cabin_d",
       "passed": true
     },
     {
-      "check": "DDS mip chain trk_man_tgx_2020_cabin_c",
+      "check": "DDS mip chain trk_volvo_fh_2024_cabin_d",
       "passed": true
     },
     {
-      "check": "Authored base trk_man_tgx_2020_cabin_c",
+      "check": "Authored base trk_volvo_fh_2024_cabin_d",
       "passed": true
     },
     {
-      "check": "Export packaged md_mercedes_actros_cabin_l",
+      "check": "Export packaged trk_man_tgx_2020_cabin_a",
       "passed": true
     },
     {
-      "check": "DDS dimensions md_mercedes_actros_cabin_l",
+      "check": "DDS dimensions trk_man_tgx_2020_cabin_a",
       "passed": true
     },
     {
-      "check": "DDS mip chain md_mercedes_actros_cabin_l",
+      "check": "DDS mip chain trk_man_tgx_2020_cabin_a",
       "passed": true
     },
     {
-      "check": "Authored base md_mercedes_actros_cabin_l",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_xf_space_cab",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_xf_space_cab",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_xf_space_cab",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_xf_space_cab",
-      "passed": true
-    },
-    {
-      "check": "Export packaged h8_daf_2021_xg",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions h8_daf_2021_xg",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain h8_daf_2021_xg",
-      "passed": true
-    },
-    {
-      "check": "Authored base h8_daf_2021_xg",
-      "passed": true
-    },
-    {
-      "check": "Export packaged h8_daf_2021_xg_plus",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions h8_daf_2021_xg_plus",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain h8_daf_2021_xg_plus",
-      "passed": true
-    },
-    {
-      "check": "Authored base h8_daf_2021_xg_plus",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_renault_t_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_renault_t_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_renault_t_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_renault_t_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_daf_xf_euro6_superspace",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_daf_xf_euro6_superspace",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_daf_xf_euro6_superspace",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_daf_xf_euro6_superspace",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh_2024_cabin_c_aero",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh_2024_cabin_c_aero",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh_2024_cabin_c_aero",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh_2024_cabin_c_aero",
-      "passed": true
-    },
-    {
-      "check": "Export packaged md_mercedes_actros_megaspace",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions md_mercedes_actros_megaspace",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain md_mercedes_actros_megaspace",
-      "passed": true
-    },
-    {
-      "check": "Authored base md_mercedes_actros_megaspace",
-      "passed": true
-    },
-    {
-      "check": "Export packaged fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
-      "passed": true
-    },
-    {
-      "check": "Authored base fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
-      "passed": true
-    },
-    {
-      "check": "Export packaged trk_volvo_fh_2021_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS dimensions trk_volvo_fh_2021_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "DDS mip chain trk_volvo_fh_2021_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Authored base trk_volvo_fh_2021_cabin_b",
+      "check": "Authored base trk_man_tgx_2020_cabin_a",
       "passed": true
     },
     {
@@ -2400,6 +1644,758 @@
       "passed": true
     },
     {
+      "check": "Export packaged scania-s-normal-roof",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions scania-s-normal-roof",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain scania-s-normal-roof",
+      "passed": true
+    },
+    {
+      "check": "Authored base scania-s-normal-roof",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_renault_premium_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_renault_premium_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_renault_premium_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_renault_premium_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh_2021_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh_2021_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh_2021_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh_2021_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet_renault_t_s_panel_b47c83_2356",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet_renault_t_s_panel_b47c83_2356",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet_renault_t_s_panel_b47c83_2356",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet_renault_t_s_panel_b47c83_2356",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet_volvo_fh16_2012_chassis_9c0108_2155",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet_volvo_fh16_2012_chassis_9c0108_2155",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet_volvo_fh16_2012_chassis_9c0108_2155",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet_volvo_fh16_2012_chassis_9c0108_2155",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh16_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh16_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh16_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh16_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_xf_electric_slh",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_xf_electric_slh",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_xf_electric_slh",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_xf_electric_slh",
+      "passed": true
+    },
+    {
+      "check": "Export packaged h8_daf_2021_xg_plus",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions h8_daf_2021_xg_plus",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain h8_daf_2021_xg_plus",
+      "passed": true
+    },
+    {
+      "check": "Authored base h8_daf_2021_xg_plus",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_mercedes_actros2014_bigspace",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_mercedes_actros2014_bigspace",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_mercedes_actros2014_bigspace",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_mercedes_actros2014_bigspace",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_renault_premium_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_renault_premium_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_renault_premium_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_renault_premium_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh16_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh16_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh16_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh16_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Export packaged scania-s-high-roof",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions scania-s-high-roof",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain scania-s-high-roof",
+      "passed": true
+    },
+    {
+      "check": "Authored base scania-s-high-roof",
+      "passed": true
+    },
+    {
+      "check": "Export packaged h8_mercedes_actros2014_cab",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions h8_mercedes_actros2014_cab",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain h8_mercedes_actros2014_cab",
+      "passed": true
+    },
+    {
+      "check": "Authored base h8_mercedes_actros2014_cab",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet_scania_r_2016_chassis_6920f0_2011",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet_scania_r_2016_chassis_6920f0_2011",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet_scania_r_2016_chassis_6920f0_2011",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet_scania_r_2016_chassis_6920f0_2011",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_xf_super_s_cab",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_xf_super_s_cab",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_xf_super_s_cab",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_xf_super_s_cab",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_xf_euro6_space",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_xf_euro6_space",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_xf_euro6_space",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_xf_euro6_space",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh16_2012_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh16_2012_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh16_2012_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh16_2012_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_man_tgx_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_man_tgx_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_man_tgx_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_man_tgx_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Export packaged h8_daf_2021_xf",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions h8_daf_2021_xf",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain h8_daf_2021_xf",
+      "passed": true
+    },
+    {
+      "check": "Authored base h8_daf_2021_xf",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_renault_t_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_renault_t_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_renault_t_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_renault_t_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh16_2012_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh16_2012_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh16_2012_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh16_2012_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh_2024_cabin_a_aero",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh_2024_cabin_a_aero",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh_2024_cabin_a_aero",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh_2024_cabin_a_aero",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_mercedes_actros_cabin_l",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_mercedes_actros_cabin_l",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_mercedes_actros_cabin_l",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_mercedes_actros_cabin_l",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_man_tgx_euro6_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_man_tgx_euro6_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_man_tgx_euro6_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_man_tgx_euro6_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh_2024_cabin_c_aero",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh_2024_cabin_c_aero",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh_2024_cabin_c_aero",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh_2024_cabin_c_aero",
+      "passed": true
+    },
+    {
+      "check": "Export packaged h8_scania_s_2016_cab",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions h8_scania_s_2016_cab",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain h8_scania_s_2016_cab",
+      "passed": true
+    },
+    {
+      "check": "Authored base h8_scania_s_2016_cab",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_mercedes_actros_megaspace",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_mercedes_actros_megaspace",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_mercedes_actros_megaspace",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_mercedes_actros_megaspace",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_man_tgx_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_man_tgx_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_man_tgx_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_man_tgx_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_iveco_stralis_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_iveco_stralis_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_iveco_stralis_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_iveco_stralis_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Export packaged fleet_mercedes_actros2014_chassis_b4bf64_2290",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions fleet_mercedes_actros2014_chassis_b4bf64_2290",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain fleet_mercedes_actros2014_chassis_b4bf64_2290",
+      "passed": true
+    },
+    {
+      "check": "Authored base fleet_mercedes_actros2014_chassis_b4bf64_2290",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_renault_magnum_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_renault_magnum_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_renault_magnum_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_renault_magnum_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_iveco_stralis_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_iveco_stralis_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_iveco_stralis_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_iveco_stralis_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_man_tgx_2020_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_man_tgx_2020_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_man_tgx_2020_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_man_tgx_2020_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh_2024_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh_2024_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh_2024_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh_2024_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_man_tgx_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_man_tgx_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_man_tgx_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_man_tgx_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_man_tgx_euro6_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_man_tgx_euro6_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_man_tgx_euro6_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_man_tgx_euro6_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh16_2012_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh16_2012_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh16_2012_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh16_2012_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_volvo_fh_2021_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_volvo_fh_2021_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_volvo_fh_2021_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_volvo_fh_2021_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_xf_space_cab",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_xf_space_cab",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_xf_space_cab",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_xf_space_cab",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_2021_xg_plus",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_2021_xg_plus",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_2021_xg_plus",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_2021_xg_plus",
+      "passed": true
+    },
+    {
+      "check": "Export packaged h8_daf_2021_xg",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions h8_daf_2021_xg",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain h8_daf_2021_xg",
+      "passed": true
+    },
+    {
+      "check": "Authored base h8_daf_2021_xg",
+      "passed": true
+    },
+    {
+      "check": "Export packaged trk_renault_t_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions trk_renault_t_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain trk_renault_t_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Authored base trk_renault_t_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_xf_s_cab_plus",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_xf_s_cab_plus",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_xf_s_cab_plus",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_xf_s_cab_plus",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_daf_xd_sl",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_daf_xd_sl",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_daf_xd_sl",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_daf_xd_sl",
+      "passed": true
+    },
+    {
+      "check": "Export packaged md_mercedes_actros2014_streamspace",
+      "passed": true
+    },
+    {
+      "check": "DDS dimensions md_mercedes_actros2014_streamspace",
+      "passed": true
+    },
+    {
+      "check": "DDS mip chain md_mercedes_actros2014_streamspace",
+      "passed": true
+    },
+    {
+      "check": "Authored base md_mercedes_actros2014_streamspace",
+      "passed": true
+    },
+    {
       "check": "Accessory definition exists base/def/vehicle/truck/scania.s_2016/paint_job/accessory/gtsrsc_a.sii",
       "passed": true
     },
@@ -2408,19 +2404,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists scania-s-high-roof",
       "passed": true
     },
     {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2436,7 +2432,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists scania-s-normal-roof",
       "passed": true
     },
     {
@@ -2444,7 +2440,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists scania-s-normal-roof",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2456,19 +2452,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_volvo_fh16_cabin_a",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
+      "check": "Accessory texture exists trk_volvo_fh16_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2480,19 +2476,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists trk_volvo_fh16_cabin_b",
       "passed": true
     },
     {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2508,15 +2504,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists trk_volvo_fh16_cabin_c",
       "passed": true
     },
     {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2528,19 +2524,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists trk_volvo_fh16_2012_cabin_a",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh16_2012_sideskirts",
       "passed": true
     },
     {
@@ -2548,7 +2532,19 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists trk_volvo_fh16_2012_side_deflectors_8x",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh16_2012_sideskirts",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2564,7 +2560,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -2572,15 +2568,15 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists trk_volvo_fh16_2012_side_deflectors_8x",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists trk_volvo_fh16_2012_sideskirts",
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh16_2012_side_deflectors_8x",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2592,11 +2588,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
       "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh16_2012_side_deflectors_8x",
       "passed": true
     },
     {
@@ -2608,11 +2608,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh16_2012_side_deflectors_8x",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2624,19 +2620,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2021_side_deflectors_8x",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2021_cabin_a",
+      "check": "Accessory texture exists trk_volvo_fh_2021_sideskirts",
       "passed": true
     },
     {
@@ -2644,7 +2628,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_volvo_fh_2021_sideskirts",
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2021_side_deflectors_8x",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2021_cabin_a",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2656,7 +2652,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_volvo_fh_2021_cabin_b",
       "passed": true
     },
     {
@@ -2664,7 +2660,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_volvo_fh_2021_side_deflectors_8x",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -2672,11 +2668,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
+      "check": "Accessory texture exists trk_volvo_fh_2021_side_deflectors_8x",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_volvo_fh_2021_cabin_b",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2688,15 +2684,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2021_side_deflectors_8x",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
+      "check": "Accessory texture exists trk_volvo_fh_2021_sideskirts",
       "passed": true
     },
     {
@@ -2704,11 +2692,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_volvo_fh_2021_sideskirts",
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2021_side_deflectors_8x",
       "passed": true
     },
     {
       "check": "Accessory texture exists trk_volvo_fh_2021_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2720,19 +2716,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_volvo_fh_2024_s_deflector_c83507_2155",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -2740,15 +2724,27 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists fleet_volvo_fh_2024_s_deflector_c83507_2155",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists trk_volvo_fh_2024_cabin_a",
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
+      "check": "Accessory texture exists trk_volvo_fh_2024_sideskirts",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_volvo_fh_2024_sideskirts",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2760,23 +2756,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_volvo_fh_2024_s_deflector_c83507_2155",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_cabin_a_aero",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -2784,11 +2764,27 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
+      "check": "Accessory texture exists fleet_volvo_fh_2024_s_deflector_c83507_2155",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
       "check": "Accessory texture exists trk_volvo_fh_2024_sideskirts",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2024_cabin_a_aero",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2800,23 +2796,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists trk_volvo_fh_2024_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors_8x",
       "passed": true
     },
     {
@@ -2824,7 +2804,23 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors_8x",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists trk_volvo_fh_2024_sideskirts",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2836,19 +2832,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_cabin_c",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -2856,11 +2840,23 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
       "check": "Accessory texture exists trk_volvo_fh_2024_sideskirts",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2024_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2872,19 +2868,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors_8x",
+      "check": "Accessory texture exists trk_volvo_fh_2024_cabin_c_aero",
       "passed": true
     },
     {
@@ -2892,11 +2876,23 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors_8x",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists trk_volvo_fh_2024_sideskirts",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_volvo_fh_2024_cabin_c_aero",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2908,19 +2904,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_cabin_d",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -2928,11 +2912,23 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
       "check": "Accessory texture exists trk_volvo_fh_2024_sideskirts",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2024_cabin_d",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2944,7 +2940,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors_8x",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
       "passed": true
     },
     {
@@ -2956,19 +2960,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors_8x",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists trk_volvo_fh_2024_sideskirts",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -2984,11 +2980,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_iveco_stralis_cabin_a",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_iveco_stralis_cabin_a",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3024,11 +3020,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_iveco_stralis_cabin_c",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_iveco_stralis_cabin_c",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3040,15 +3036,15 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists trk_iveco_hiway_cabin_a",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
       "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_iveco_hiway_cabin_a",
       "passed": true
     },
     {
@@ -3068,11 +3064,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3108,11 +3104,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_man_tgx_cabin_b",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_man_tgx_cabin_b",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3128,11 +3124,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_man_tgx_cabin_c",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_man_tgx_cabin_c",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3144,11 +3140,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3156,11 +3152,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_man_tgx_euro6_cabin_a",
+      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+      "check": "Accessory texture exists trk_man_tgx_euro6_cabin_a",
       "passed": true
     },
     {
@@ -3172,11 +3168,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3184,7 +3180,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
       "passed": true
     },
     {
@@ -3200,15 +3196,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
+      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
       "passed": true
     },
     {
@@ -3216,7 +3204,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3228,11 +3224,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
       "passed": true
     },
     {
       "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -3244,11 +3244,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3260,7 +3256,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_man_tgx_2020_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
       "passed": true
     },
     {
@@ -3268,7 +3268,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_man_tgx_2020_cabin_b",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -3276,11 +3276,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3292,7 +3288,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
       "passed": true
     },
     {
@@ -3300,19 +3296,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
+      "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
       "check": "Accessory texture exists trk_man_tgx_2020_cabin_c",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3324,15 +3320,15 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists trk_renault_magnum_cabin_a",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
       "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_renault_magnum_cabin_a",
       "passed": true
     },
     {
@@ -3344,15 +3340,15 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists trk_renault_premium_cabin_a",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
       "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_renault_premium_cabin_a",
       "passed": true
     },
     {
@@ -3364,11 +3360,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_renault_premium_cabin_b",
+      "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-white",
+      "check": "Accessory texture exists trk_renault_premium_cabin_b",
       "passed": true
     },
     {
@@ -3384,7 +3380,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_renault_t_sideskirts_6x_long",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -3404,15 +3404,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists fleet_renault_t_s_panel_b47c83_2356",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_renault_t_sideskirts_6x_long",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3424,27 +3420,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_renault_t_sideskirts_6x_short",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet_renault_t_s_panel_4faa01_2115",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_renault_t_cabin_b",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_renault_t_sideskirts_4x",
+      "check": "Accessory texture exists trk_renault_t_sideskirts_6x_long",
       "passed": true
     },
     {
@@ -3452,7 +3428,27 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_renault_t_sideskirts_6x_long",
+      "check": "Accessory texture exists trk_renault_t_cabin_b",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_renault_t_sideskirts_6x_short",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet_renault_t_s_panel_4faa01_2115",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists trk_renault_t_sideskirts_4x",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3464,11 +3460,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_renault_etech_t_cabin_a",
+      "check": "Accessory texture exists fleet_renault_etech_t_s_panel_8545bf_2115",
       "passed": true
     },
     {
@@ -3476,11 +3468,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_renault_etech_t_s_panel_8545bf_2115",
+      "check": "Accessory texture exists trk_renault_etech_t_cabin_a",
       "passed": true
     },
     {
       "check": "Accessory texture exists fleet_renault_etech_t_filter_20eb85_2115",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3492,11 +3488,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3504,7 +3500,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
       "passed": true
     },
     {
@@ -3520,15 +3516,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
+      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
       "passed": true
     },
     {
@@ -3536,7 +3524,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3548,11 +3544,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3560,11 +3556,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_man_tgx_euro6_cabin_a",
+      "check": "Accessory texture exists fleet_man_tgx_euro6_s_strip_e4138d_2125",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_man_tgx_euro6_f_wnd_frame_b86562_2125",
+      "check": "Accessory texture exists trk_man_tgx_euro6_cabin_a",
       "passed": true
     },
     {
@@ -3576,15 +3572,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists h8_mercedes_actros2014_cab",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -3592,7 +3580,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
+      "check": "Accessory texture exists h8_mercedes_actros2014_cab",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3608,11 +3604,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists h8_scania_r_cab",
       "passed": true
     },
     {
-      "check": "Accessory texture exists h8_scania_r_cab",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3628,7 +3624,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists h8_scania_r_2016_cab",
       "passed": true
     },
     {
@@ -3636,7 +3632,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists h8_scania_r_2016_cab",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3652,11 +3648,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists h8_scania_streamline_cab",
       "passed": true
     },
     {
-      "check": "Accessory texture exists h8_scania_streamline_cab",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3672,15 +3668,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists h8_scania_s_2016_cab",
       "passed": true
     },
     {
       "check": "Accessory texture exists fleet_scania_s_2016_chassis_0ec1bd_2167",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3700,11 +3696,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists fleet_volvo_fh16_2012_chassis_9c0108_2155",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_volvo_fh16_2012_chassis_9c0108_2155",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3720,11 +3716,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists h8_daf_2021_xf",
       "passed": true
     },
     {
-      "check": "Accessory texture exists h8_daf_2021_xf",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3740,11 +3736,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists h8_daf_2021_xg",
       "passed": true
     },
     {
-      "check": "Accessory texture exists h8_daf_2021_xg",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3756,15 +3752,15 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists h8_daf_2021_xg_plus",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
       "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists h8_daf_2021_xg_plus",
       "passed": true
     },
     {
@@ -3776,11 +3772,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_b",
+      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
       "passed": true
     },
     {
@@ -3788,11 +3780,15 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_b",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3804,7 +3800,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
       "passed": true
     },
     {
@@ -3816,11 +3812,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
+      "check": "Accessory texture exists trk_man_tgx_2020_cabin_c",
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_man_tgx_2020_cabin_c",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3832,7 +3828,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
       "passed": true
     },
     {
@@ -3848,7 +3844,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists trk_man_tgx_2020_cabin_deflectors_cabin_c",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3860,11 +3856,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2021_side_deflectors_8x",
+      "check": "Accessory texture exists fleet_volvo_fh_2021_chassis_a008f9_2155",
       "passed": true
     },
     {
@@ -3872,11 +3864,15 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists trk_volvo_fh_2021_side_deflectors_8x",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists trk_volvo_fh_2021_cabin_a",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_volvo_fh_2021_chassis_a008f9_2155",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -3888,7 +3884,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists trk_volvo_fh_2024_cabin_b",
       "passed": true
     },
     {
@@ -3896,15 +3892,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_cabin_b",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
       "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors_8x",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
@@ -3920,19 +3916,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists fleet_volvo_fh_2024_chassis_659f14_2155",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-white",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
       "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors_8x",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
@@ -3952,11 +3948,15 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists fleet_volvo_fh_2024_chassis_659f14_2155",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet_volvo_fh_2024_chassis_659f14_2155",
+      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors_8x",
       "passed": true
     },
     {
@@ -3965,10 +3965,6 @@
     },
     {
       "check": "Accessory texture exists trk_volvo_fh_2024_cabin_a_aero",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists trk_volvo_fh_2024_side_deflectors_8x",
       "passed": true
     },
     {
@@ -3988,7 +3984,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists solid-navy",
       "passed": true
     },
     {
@@ -3996,7 +3992,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists solid-navy",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4008,19 +4004,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists md_mercedes_actros_cabin_l",
       "passed": true
     },
     {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4032,19 +4028,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists md_mercedes_actros_cabin_l_lw",
       "passed": true
     },
     {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4056,19 +4052,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists md_mercedes_actros2014_gigaspace",
       "passed": true
     },
     {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4084,7 +4080,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists md_mercedes_actros2014_bigspace",
       "passed": true
     },
     {
@@ -4092,7 +4088,7 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists md_mercedes_actros2014_bigspace",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4108,15 +4104,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists md_mercedes_actros2014_streamspace",
       "passed": true
     },
     {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4132,15 +4128,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists md_daf_xf_super_s_cab",
       "passed": true
     },
     {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4152,19 +4148,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-white",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists md_daf_xf_s_cab_plus",
       "passed": true
     },
     {
+      "check": "Accessory texture exists fleet-solid-white",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4180,15 +4176,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists md_daf_xf_space_cab",
       "passed": true
     },
     {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4200,19 +4196,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists md_daf_xf_euro6_superspace",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists md_daf_xf_euro6_superspace",
       "passed": true
     },
     {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4224,19 +4220,19 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists md_daf_xf_euro6_spacespoiler",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists md_daf_xf_euro6_spacespoiler",
       "passed": true
     },
     {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4252,15 +4248,15 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
       "check": "Accessory texture exists md_daf_xf_euro6_space",
       "passed": true
     },
     {
       "check": "Accessory texture exists solid-navy",
+      "passed": true
+    },
+    {
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4276,11 +4272,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists md_daf_2021_xg_plus",
       "passed": true
     },
     {
-      "check": "Accessory texture exists md_daf_2021_xg_plus",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4296,11 +4292,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists md_daf_2021_xg",
       "passed": true
     },
     {
-      "check": "Accessory texture exists md_daf_2021_xg",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4312,15 +4308,15 @@
       "passed": true
     },
     {
+      "check": "Accessory texture exists md_daf_2021_xf",
+      "passed": true
+    },
+    {
       "check": "Accessory texture exists fleet-solid-white",
       "passed": true
     },
     {
       "check": "Accessory texture exists fleet-solid-navy",
-      "passed": true
-    },
-    {
-      "check": "Accessory texture exists md_daf_2021_xf",
       "passed": true
     },
     {
@@ -4336,11 +4332,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists md_daf_xd_slh",
       "passed": true
     },
     {
-      "check": "Accessory texture exists md_daf_xd_slh",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4376,11 +4372,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists md_daf_xd_day",
       "passed": true
     },
     {
-      "check": "Accessory texture exists md_daf_xd_day",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -4396,11 +4392,11 @@
       "passed": true
     },
     {
-      "check": "Accessory texture exists fleet-solid-navy",
+      "check": "Accessory texture exists md_daf_xf_electric_slh",
       "passed": true
     },
     {
-      "check": "Accessory texture exists md_daf_xf_electric_slh",
+      "check": "Accessory texture exists fleet-solid-navy",
       "passed": true
     },
     {
@@ -10936,11 +10932,11 @@
       "passed": true
     },
     {
-      "check": "Preserved module gtsr-coaches-v0.5.3.scs",
+      "check": "Preserved module payloads gtsr-coaches-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "Preserved module gtsr-trailers-v0.5.3.scs",
+      "check": "Preserved module payloads gtsr-trailers-v0.5.4.scs",
       "passed": true
     }
   ]

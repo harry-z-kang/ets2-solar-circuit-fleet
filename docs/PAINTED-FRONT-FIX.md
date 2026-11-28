@@ -8,7 +8,7 @@ The Scania intake was missing from the earlier color projection. It uses a reser
 
 ## Install and select the painted parts
 
-Install [truck v0.5.3](https://github.com/harry-z-kang/ets2-solar-circuit-fleet/releases/download/v0.5.3/gtsr-trucks-v0.5.3.scs) and [coach v0.5.3](../mods/gtsr-coaches-v0.5.3.scs), deactivating older truck and coach modules. Trailer artwork is unchanged. Paint-job IDs, names and suitability are retained.
+Install [truck v0.5.4](https://github.com/harry-z-kang/ets2-solar-circuit-fleet/releases/download/v0.5.3/gtsr-trucks-v0.5.4.scs) and [coach v0.5.4](../mods/gtsr-coaches-v0.5.4.scs), deactivating older truck and coach modules. Trailer artwork is unchanged. Paint-job IDs, names and suitability are retained.
 
 - Scania: select the **Standard Painted** front intake, replacing Standard Plastic. The existing Solar Circuit paint job supplies the new front band.
 - FH6 Aero XL: retain **Solar Circuit - Van Leer**, select painted cab fenders, and use Stock Aero or Exclusive Aero headlights. Painted sunshade options now inherit white. **TK-05 / VAN LEER** and the white painted mirrors remain.

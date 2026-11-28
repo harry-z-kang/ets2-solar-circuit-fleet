@@ -20,7 +20,7 @@ Both side views, both front three-quarter views and a straight front view were r
 
 ## Install
 
-Replace the previous truck module with [truck v0.5.3](../mods/gtsr-trucks-v0.5.3.scs), deactivate the older truck copy, and retain **Solar Circuit - Van Leer** on the FH6 Aero XL. Coach v0.5.3 and trailer v0.5.3 are unchanged.
+Replace the previous truck module with [truck v0.5.4](../mods/gtsr-trucks-v0.5.4.scs), deactivate the older truck copy, and retain **Solar Circuit - Van Leer** on the FH6 Aero XL. Coach v0.5.3 and trailer v0.5.4 are unchanged.
 
 The FH6 artwork change affects only its main cab DDS. All three module filenames and Mod Manager versions now use v0.5.3. Apart from version/description metadata, other archive members, 117 unrelated texture sets, accessory assignments, coach/trailer gameplay payloads, menu names and paint IDs are preserved. See the [module version checks](../source/module-version-validation.json). No active game profile or user mod folder was modified.
 

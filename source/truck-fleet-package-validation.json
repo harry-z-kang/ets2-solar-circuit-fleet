@@ -1,7 +1,7 @@
 {
-  "version": "0.5.3",
-  "checks_passed": 849,
-  "checks_total": 849,
+  "version": "0.5.4",
+  "checks_passed": 855,
+  "checks_total": 855,
   "failures": [],
   "scope": "Public package file sizes, local documentation links, module integrity and install inventory.",
   "checks": [
@@ -474,7 +474,7 @@
       "passed": true
     },
     {
-      "check": "Local link docs/8X4-LIVERIES.md -> ../mods/gtsr-trucks-v0.5.3.scs",
+      "check": "Local link docs/8X4-LIVERIES.md -> ../mods/gtsr-trucks-v0.5.4.scs",
       "passed": true
     },
     {
@@ -606,7 +606,7 @@
       "passed": true
     },
     {
-      "check": "Local link docs/FH6-LARGER-LOGO.md -> ../mods/gtsr-trucks-v0.5.3.scs",
+      "check": "Local link docs/FH6-LARGER-LOGO.md -> ../mods/gtsr-trucks-v0.5.4.scs",
       "passed": true
     },
     {
@@ -678,7 +678,7 @@
       "passed": true
     },
     {
-      "check": "Local link docs/MERCEDES-DAF-LIVERIES.md -> ../mods/gtsr-trucks-v0.5.3.scs",
+      "check": "Local link docs/MERCEDES-DAF-LIVERIES.md -> ../mods/gtsr-trucks-v0.5.4.scs",
       "passed": true
     },
     {
@@ -718,7 +718,7 @@
       "passed": true
     },
     {
-      "check": "Local link docs/PAINTED-FRONT-FIX.md -> ../mods/gtsr-coaches-v0.5.3.scs",
+      "check": "Local link docs/PAINTED-FRONT-FIX.md -> ../mods/gtsr-coaches-v0.5.4.scs",
       "passed": true
     },
     {
@@ -806,7 +806,7 @@
       "passed": true
     },
     {
-      "check": "Local link docs/TRUCK-FLEET-VISUAL-CHECK.md -> ../mods/gtsr-trucks-v0.5.3.scs",
+      "check": "Local link docs/TRUCK-FLEET-VISUAL-CHECK.md -> ../mods/gtsr-trucks-v0.5.4.scs",
       "passed": true
     },
     {
@@ -846,7 +846,7 @@
       "passed": true
     },
     {
-      "check": "Local link docs/TRUCK-LIVERIES.md -> ../mods/gtsr-trucks-v0.5.3.scs",
+      "check": "Local link docs/TRUCK-LIVERIES.md -> ../mods/gtsr-trucks-v0.5.4.scs",
       "passed": true
     },
     {
@@ -883,6 +883,10 @@
     },
     {
       "check": "Local link FLEET-GUIDE.html -> previews/fleet-preview.png",
+      "passed": true
+    },
+    {
+      "check": "Local link FLEET-GUIDE.html -> docs/TRUCK-FLEET-VISUAL-CHECK.md",
       "passed": true
     },
     {
@@ -938,15 +942,15 @@
       "passed": true
     },
     {
-      "check": "Local link FLEET-GUIDE.html -> mods/gtsr-trucks-v0.5.3.scs",
+      "check": "Local link FLEET-GUIDE.html -> mods/gtsr-trucks-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "Local link FLEET-GUIDE.html -> mods/gtsr-trailers-v0.5.3.scs",
+      "check": "Local link FLEET-GUIDE.html -> mods/gtsr-trailers-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "Local link FLEET-GUIDE.html -> mods/gtsr-coaches-v0.5.3.scs",
+      "check": "Local link FLEET-GUIDE.html -> mods/gtsr-coaches-v0.5.4.scs",
       "passed": true
     },
     {
@@ -1006,15 +1010,15 @@
       "passed": true
     },
     {
-      "check": "GitHub file limit mods/gtsr-coaches-v0.5.3.scs",
+      "check": "GitHub file limit mods/gtsr-coaches-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "GitHub file limit mods/gtsr-trailers-v0.5.3.scs",
+      "check": "GitHub file limit mods/gtsr-trailers-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "GitHub file limit mods/gtsr-trucks-v0.5.3.scs",
+      "check": "GitHub file limit mods/gtsr-trucks-v0.5.4.scs",
       "passed": true
     },
     {
@@ -1194,6 +1198,10 @@
       "passed": true
     },
     {
+      "check": "Local link README.md -> source/release-validation.json",
+      "passed": true
+    },
+    {
       "check": "Local link README.md -> docs/TRUCK-FLEET-VISUAL-CHECK.md",
       "passed": true
     },
@@ -1222,7 +1230,7 @@
       "passed": true
     },
     {
-      "check": "Local link README.md -> mods/gtsr-trucks-v0.5.3.scs",
+      "check": "Local link README.md -> mods/gtsr-trucks-v0.5.4.scs",
       "passed": true
     },
     {
@@ -1234,11 +1242,11 @@
       "passed": true
     },
     {
-      "check": "Local link README.md -> mods/gtsr-trailers-v0.5.3.scs",
+      "check": "Local link README.md -> mods/gtsr-trailers-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "Local link README.md -> mods/gtsr-coaches-v0.5.3.scs",
+      "check": "Local link README.md -> mods/gtsr-coaches-v0.5.4.scs",
       "passed": true
     },
     {
@@ -1666,6 +1674,18 @@
       "passed": true
     },
     {
+      "check": "GitHub file limit source/release-0.5.4-preservation.json",
+      "passed": true
+    },
+    {
+      "check": "GitHub file limit source/release-validation.json",
+      "passed": true
+    },
+    {
+      "check": "GitHub file limit source/release.json",
+      "passed": true
+    },
+    {
       "check": "GitHub file limit source/repository-validation.json",
       "passed": true
     },
@@ -1759,6 +1779,10 @@
     },
     {
       "check": "GitHub file limit source/validate_panel_refinement.py",
+      "passed": true
+    },
+    {
+      "check": "GitHub file limit source/validate_release.py",
       "passed": true
     },
     {
@@ -3366,39 +3390,39 @@
       "passed": true
     },
     {
-      "check": "Archive integrity gtsr-coaches-v0.5.3.scs",
+      "check": "Archive integrity gtsr-coaches-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "No duplicate archive members gtsr-coaches-v0.5.3.scs",
+      "check": "No duplicate archive members gtsr-coaches-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "No private development inputs gtsr-coaches-v0.5.3.scs",
+      "check": "No private development inputs gtsr-coaches-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "Archive integrity gtsr-trailers-v0.5.3.scs",
+      "check": "Archive integrity gtsr-trailers-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "No duplicate archive members gtsr-trailers-v0.5.3.scs",
+      "check": "No duplicate archive members gtsr-trailers-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "No private development inputs gtsr-trailers-v0.5.3.scs",
+      "check": "No private development inputs gtsr-trailers-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "Archive integrity gtsr-trucks-v0.5.3.scs",
+      "check": "Archive integrity gtsr-trucks-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "No duplicate archive members gtsr-trucks-v0.5.3.scs",
+      "check": "No duplicate archive members gtsr-trucks-v0.5.4.scs",
       "passed": true
     },
     {
-      "check": "No private development inputs gtsr-trucks-v0.5.3.scs",
+      "check": "No private development inputs gtsr-trucks-v0.5.4.scs",
       "passed": true
     }
   ]
