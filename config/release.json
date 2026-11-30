@@ -1,0 +1,16 @@
+{
+  "version": "0.5.4",
+  "previous_version": "0.5.3",
+  "source_commit": "0c54eed3b18521c7f95c9f13b2ec8c74eac2ff5c",
+  "modules": {
+    "trucks": "gtsr-trucks-v0.5.4.scs",
+    "coaches": "gtsr-coaches-v0.5.4.scs",
+    "trailers": "gtsr-trailers-v0.5.4.scs"
+  },
+  "bundle": "Solar-Circuit-Fleet-v0.5.4.zip",
+  "module_sha256": {
+    "gtsr-coaches-v0.5.4.scs": "dbc8a9e12b1f900c60052e8db0a0dd7bd67dba379869ea042c3ce62191a824b4",
+    "gtsr-trailers-v0.5.4.scs": "64b7293b6c29ee470ec5613b81e257cef62572f5cf014ea2cbed0dfdd7702fb8",
+    "gtsr-trucks-v0.5.4.scs": "f0d790694e863fff0d3ccbf9d6596e510e60b374769151f3769331946b0006e8"
+  }
+}

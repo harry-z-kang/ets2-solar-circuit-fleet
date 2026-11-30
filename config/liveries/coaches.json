@@ -1,0 +1,90 @@
+{
+  "center_above_ground_m": 1.0,
+  "logo_height_m": 0.5,
+  "coaches": {
+    "man-lions-coach-139": {
+      "fleet": "CO-01",
+      "ground_model_y_m": 0.008745014667510986,
+      "model": "vehicle/bus/man_lions_24/cabin/cab_139h6.pim",
+      "sides": [
+        {
+          "side": "left",
+          "logo": [
+            2093.2798097816076,
+            3564.029003035005,
+            1073.4403804367848
+          ],
+          "fleet_y": 3836.8828180792952,
+          "fleet_size": 39.03419565224672,
+          "measured_top_above_ground_m": 1.2500000846867632,
+          "measured_center_above_ground_m": 0.9999999200932133,
+          "measured_bottom_above_ground_m": 0.7500000000000006
+        },
+        {
+          "side": "right",
+          "logo": [
+            2093.358564701204,
+            3488.3719285762586,
+            1073.2828705975912
+          ],
+          "fleet_y": 3761.185258878335,
+          "fleet_size": 39.028468021730596,
+          "measured_top_above_ground_m": 1.25,
+          "measured_center_above_ground_m": 0.9999974996661658,
+          "measured_bottom_above_ground_m": 0.75
+        }
+      ]
+    },
+    "scania-touring-137": {
+      "fleet": "CO-02",
+      "ground_model_y_m": 0.0513494610786438,
+      "model": "vehicle/bus/scania_touring_23/cabin/cab_137h6.pim",
+      "sides": [
+        {
+          "side": "left",
+          "logo": [
+            2110.5145030163753,
+            3576.178606929685,
+            1038.9709939672491
+          ],
+          "fleet_y": 3840.3414521658688,
+          "fleet_size": 37.78076341699088,
+          "measured_top_above_ground_m": 1.2499999999999998,
+          "measured_center_above_ground_m": 0.9998731263262064,
+          "measured_bottom_above_ground_m": 0.75
+        },
+        {
+          "side": "right",
+          "logo": [
+            2109.800396754837,
+            3570.7231388791715,
+            1040.3992064903257
+          ],
+          "fleet_y": 3835.179009439021,
+          "fleet_size": 37.832698417830024,
+          "measured_top_above_ground_m": 1.2499999999999998,
+          "measured_center_above_ground_m": 0.9999986425544081,
+          "measured_bottom_above_ground_m": 0.75
+        }
+      ]
+    }
+  },
+  "volvo": {
+    "logo": [
+      2350,
+      2990,
+      1050
+    ],
+    "car": [
+      4520,
+      3340,
+      630
+    ],
+    "caption": [
+      2300,
+      3950,
+      "SR-4 AURORA / CO-03"
+    ],
+    "car_asset": "sr4-team-illustration.png"
+  }
+}

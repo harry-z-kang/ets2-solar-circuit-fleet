@@ -9,3 +9,7 @@ __pycache__/
 Thumbs.db
 work/
 outputs/
+reports/*.json
+*.egg-info/
+build/
+dist/
