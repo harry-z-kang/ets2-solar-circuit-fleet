@@ -8,11 +8,11 @@ From this checkout in PowerShell:
 
 ```powershell
 python -m venv .venv
-.venv/Scripts/python.exe -m pip install -e .
+.venv/Scripts/python.exe -m pip install -e ".[dev]"
 .venv/Scripts/solar-circuit.exe --help
 ```
 
-The package declares Pillow 13.0.0 and PyMuPDF 1.28.2. `python -m solar_circuit` is equivalent to the console command. The tools are repository-scoped; keep the editable installation or set `SOLAR_CIRCUIT_ROOT`. Fleet caption authoring also uses Windows Arial.
+Use **Python 3.15 or newer** to create the environment. The package declares Pillow 13.0.0 and PyMuPDF 1.28.2. The `dev` extra installs Black, Pyright and NumPy, which supplies the optional array types referenced by Pillow's annotations. `python -m solar_circuit` is equivalent to the console command. The tools are repository-scoped; keep the editable installation or set `SOLAR_CIRCUIT_ROOT`. Fleet caption authoring also uses Windows Arial.
 
 ## Inputs and outputs
 
@@ -26,6 +26,7 @@ The package declares Pillow 13.0.0 and PyMuPDF 1.28.2. `python -m solar_circuit`
 | `config/blender/` | Inspection assemblies and part/texture selections |
 | `config/baselines/` | Hashes protecting unrelated liveries and approved release payloads |
 | `source/solar_circuit/` | Shared library and command implementations |
+| `typings/` | Narrow API stubs for the consumed Blender/mathutils and PyMuPDF interfaces |
 | `reports/*.json` | Regenerated validation results; ignored by Git |
 | `rebuilt/` | Regenerated PNG/DDS exports and module copies; ignored by Git |
 | `work/` | Private models, scenes, extracted definitions and local caches; ignored by Git |
@@ -56,11 +57,15 @@ Current generators replace canonical SVGs from their layout/base inputs. Export 
 ## Validate
 
 ```powershell
+.venv/Scripts/black.exe --check .
+.venv/Scripts/pyright.exe
 .venv/Scripts/python.exe -m unittest discover -s tests -v
 .venv/Scripts/solar-circuit.exe validate-release
 .venv/Scripts/solar-circuit.exe validate-fleet --exports rebuilt/textures
 .venv/Scripts/solar-circuit.exe audit --exports rebuilt/textures
 ```
+
+`pyproject.toml` sets Pyright to **strict** mode for the package, tests and stubs, and targets Python 3.15 in both Pyright and Black. All functions have annotated parameters and return values. Shared `TypedDict` schemas cover configuration, parsed geometry, materials and inspection data. No project annotations use `Any`. JSON decoding has one explicit type-assertion boundary in `jsonio.py`; it does not replace runtime validation. The Blender API stubs let the embedded scripts receive the same strict checks without importing Blender on the host. See [stub scope](../typings/README.md).
 
 Exact export comparisons apply to the approved sources; intentional livery edits will differ until reviewed. `validate-fleet --renders work/fleet-qa/after` checks saved four-view evidence against current module hashes. Reports are regenerated under ignored `reports/`.
 

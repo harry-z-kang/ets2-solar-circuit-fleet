@@ -6,8 +6,11 @@ build-backend = "setuptools.build_meta"
 name = "solar-circuit-tools"
 version = "0.5.4"
 description = "Livery authoring, packaging, and private Blender inspection tools"
-requires-python = ">=3.11"
+requires-python = ">=3.15"
 dependencies = ["Pillow==13.0.0", "PyMuPDF==1.28.2"]
+
+[project.optional-dependencies]
+dev = ["black==26.10.1", "pyright==1.1.414", "numpy==2.5.5"]
 
 [project.scripts]
 solar-circuit = "solar_circuit.cli:main"
@@ -18,3 +21,19 @@ package-dir = {"" = "source"}
 [tool.setuptools.packages.find]
 where = ["source"]
 include = ["solar_circuit*"]
+
+[tool.black]
+target-version = ["py315"]
+include = '\.pyi?$'
+extend-exclude = '/(work|rebuilt|outputs)/'
+
+[tool.pyright]
+typeCheckingMode = "strict"
+pythonVersion = "3.15"
+include = ["source", "tests", "typings"]
+exclude = ["**/__pycache__", "**/*.egg-info"]
+stubPath = "typings"
+extraPaths = ["source"]
+venvPath = "."
+venv = ".venv"
+reportUnnecessaryTypeIgnoreComment = "error"
